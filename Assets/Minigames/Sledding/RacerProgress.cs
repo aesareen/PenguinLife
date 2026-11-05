@@ -13,6 +13,7 @@ namespace PenguinLife.Sledding
         [SerializeField] private float distanceTraveled;
 
         private SleddingHealth health;
+        private SleddingAppetite appetite;
 
         public float DistanceTraveled => distanceTraveled;
 
@@ -35,13 +36,14 @@ namespace PenguinLife.Sledding
                 if (health.CurrentState == PenguinHealthState.Hurt)
                     return healthySpeed * hurtSpeedMultiplier;
 
-                return healthySpeed;
+                return healthySpeed * (appetite != null ? appetite.SpeedMultiplier : 1f);
             }
         }
 
         private void Awake()
         {
             health = GetComponent<SleddingHealth>();
+            appetite = GetComponent<SleddingAppetite>();
         }
 
         public void Advance(

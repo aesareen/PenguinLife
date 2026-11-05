@@ -5,7 +5,7 @@ namespace PenguinLife.Sledding
     public enum PenguinHealthState // Our three states
     {
         Healthy,
-        Hurt, // -35% speed
+        Hurt, // Speed penalty is configured on RacerProgress.
         Kaput
     }
 
@@ -14,6 +14,8 @@ namespace PenguinLife.Sledding
         [SerializeField]
         private PenguinHealthState currentState =
             PenguinHealthState.Healthy;
+
+        public event System.Action Damaged;
 
         public PenguinHealthState CurrentState => currentState;
 
@@ -27,7 +29,9 @@ namespace PenguinLife.Sledding
             else
                 currentState = PenguinHealthState.Kaput;
 
+            GetComponent<SleddingAppetite>()?.ResetFullness();
             Debug.Log($"Rico's health: {currentState}", gameObject);
+            Damaged?.Invoke();
         }
 
         public bool TryHeal()

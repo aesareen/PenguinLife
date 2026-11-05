@@ -8,6 +8,7 @@ namespace PenguinLife.Sledding
         [SerializeField] private RacerProgress player;
         [SerializeField] private RacerProgress[] racers;
         [SerializeField] private TrackSpawner spawner;
+        public float RaceDistance => raceDistance;
 
         [Min(1f)]
         [SerializeField] private float raceDistance = 60f;
@@ -23,6 +24,8 @@ namespace PenguinLife.Sledding
         // Scrolling follows the player, not every racer's speed.
         public float CurrentSpeed =>
             IsRacing ? player.CurrentSpeed : 0f;
+        
+        public float PlayerDistance => player.DistanceTraveled;
 
         public IReadOnlyList<RacerProgress> FinishOrder => finishOrder;
 

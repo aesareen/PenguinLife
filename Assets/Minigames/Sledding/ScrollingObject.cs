@@ -15,7 +15,7 @@ namespace PenguinLife.Sledding
         private void Awake()
         {
             startingPosition = transform.position;
-            race = FindFirstObjectByType<SleddingRaceManager>();
+            race = FindAnyObjectByType<SleddingRaceManager>();
 
             if (race == null)
             {

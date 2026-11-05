@@ -9,6 +9,12 @@ namespace PenguinLife.Sledding
         [SerializeField] private Transform visual;
         [SerializeField] private float jumpVelocity = 6f;
         [SerializeField] private float gravity = 15f;
+        [SerializeField] private Sprite jumpSprite;
+        [SerializeField] private Vector3 jumpSpriteOffset =
+            new Vector3(0f, -0.7f, 0f);
+
+        private SpriteRenderer visualRenderer;
+        private Sprite restingSprite;
 
         private Vector3 restingPosition;
         private SleddingHealth health;
@@ -16,6 +22,8 @@ namespace PenguinLife.Sledding
         private bool jumping;
 
         public float CurrentHeight { get; private set; }
+
+        private int restingSortingOrder;
 
         private void Awake()
         {
@@ -29,9 +37,33 @@ namespace PenguinLife.Sledding
             }
 
             restingPosition = visual.localPosition;
+            visualRenderer = visual.GetComponent<SpriteRenderer>();
+            restingSprite = visualRenderer.sprite;
+            restingSortingOrder = visualRenderer.sortingOrder;
         }
 
-          private void Update()
+        private void UpdateVisual() // Thhis allows us to update the sprite to the jumping version when we are jumping
+        {
+            if (visual == null || visualRenderer == null)
+                return;
+
+            visualRenderer.sortingOrder = jumping ? restingSortingOrder + 10 : restingSortingOrder;
+
+            bool showJumpSprite = jumping && jumpSprite != null;
+
+            visualRenderer.sprite =
+                showJumpSprite ? jumpSprite : restingSprite;
+
+            Vector3 poseOffset =
+                showJumpSprite ? jumpSpriteOffset : Vector3.zero;
+
+            visual.localPosition =
+                restingPosition
+                + Vector3.up * CurrentHeight
+                + poseOffset;
+        }
+
+        private void Update()
         {
             Keyboard keyboard = Keyboard.current;
 
@@ -55,8 +87,7 @@ namespace PenguinLife.Sledding
                 jumping = false;
             }
 
-            visual.localPosition =
-                restingPosition + Vector3.up * CurrentHeight;
+            UpdateVisual();
         }
 
         public void TryJump()
@@ -67,6 +98,7 @@ namespace PenguinLife.Sledding
             jumping = true;
             CurrentHeight = 0f;
             verticalVelocity = jumpVelocity;
+            UpdateVisual();
         }
 
         private void OnDisable()
@@ -75,8 +107,7 @@ namespace PenguinLife.Sledding
             CurrentHeight = 0f;
             verticalVelocity = 0f;
 
-            if (visual != null)
-                visual.localPosition = restingPosition;
+          UpdateVisual();
         }
     }
 }

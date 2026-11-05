@@ -7,11 +7,13 @@ namespace PenguinLife.Sledding
     {
         private SleddingHealth health;
         private SleddingJump jump;
+        private SleddingAppetite appetite;
 
         private void Awake()
         {
             health = GetComponent<SleddingHealth>();
             jump = GetComponent<SleddingJump>();
+            appetite = GetComponent<SleddingAppetite>();
         }
 
         private void OnTriggerEnter2D(Collider2D other)
@@ -32,12 +34,21 @@ namespace PenguinLife.Sledding
                     health.TakeDamage();
                 }
             }
-            else if (item.ItemType == TrackItemType.Fish)
+           else if (item.ItemType == TrackItemType.Fish)
             {
-                if (health.TryHeal())
-                {
-                    Destroy(item.gameObject); // We don't want to have infinite health boosters!
-                }
+                if (health.CurrentState == PenguinHealthState.Kaput)
+                    return;
+
+                bool healed = health.TryHeal();
+                if (!healed && appetite != null)
+                    appetite.EatExtraFish();
+
+                // Hide it immediately, then remove the object.
+                item.gameObject.SetActive(false);
+                Destroy(item.gameObject);
+
+                if (!healed)
+                    Debug.Log("Rico collected a fish!", gameObject);
             }
         }
     }
