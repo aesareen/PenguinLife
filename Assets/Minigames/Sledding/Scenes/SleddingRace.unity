@@ -134,7 +134,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &184202210
 Transform:
   m_ObjectHideFlags: 0
@@ -2378,7 +2378,7 @@ MonoBehaviour:
   - {fileID: 1870339808}
   - {fileID: 1562092751}
   spawnInterval: 1
-  approachDistance: 4
+  approachDistance: 8
 --- !u!4 &1926230463
 Transform:
   m_ObjectHideFlags: 0

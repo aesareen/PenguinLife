@@ -13,6 +13,8 @@ namespace PenguinLife.Sledding
         [SerializeField] private Vector3 jumpSpriteOffset =
             new Vector3(0f, -0.7f, 0f);
 
+        [SerializeField] private bool readKeyboard = true;
+
         private SpriteRenderer visualRenderer;
         private Sprite restingSprite;
 
@@ -67,7 +69,7 @@ namespace PenguinLife.Sledding
         {
             Keyboard keyboard = Keyboard.current;
 
-            if (keyboard != null && keyboard.spaceKey.wasPressedThisFrame)
+            if (readKeyboard && keyboard != null && keyboard.spaceKey.wasPressedThisFrame)
                 TryJump();
 
             if (!jumping)
