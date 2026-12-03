@@ -2,8 +2,6 @@ using UnityEngine;
 
 // Track what type of an item something is (obstacle or fish)
 
-using UnityEngine;
-
 namespace PenguinLife.Sledding
 {
     public enum TrackItemType
