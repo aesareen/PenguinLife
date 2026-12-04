@@ -11,6 +11,8 @@ namespace PenguinLife.Sledding
         [SerializeField] private TMPro.TMP_Text resultDetails;
         [SerializeField] private UnityEngine.UI.Button restartButton;
 
+        [SerializeField] private SleddingRaceManager race;
+
         private bool shown;
 
         private void Start()
@@ -37,7 +39,8 @@ namespace PenguinLife.Sledding
 
             if (player.Finished)
             {
-                resultTitle.text = "Race finished!";
+                int place = race != null ? race.GetPlacement(player) : 0;
+                resultTitle.text = place > 0 ? $"Rico placed #{place}" : "Race finished!";
                 resultDetails.text =
                     $"Finish time: {player.FinishTime:F2} seconds";
             }

@@ -24,7 +24,7 @@ namespace PenguinLife.Sledding
         // Scrolling follows the player, not every racer's speed.
         public float CurrentSpeed =>
             IsRacing ? player.CurrentSpeed : 0f;
-        
+
         public float PlayerDistance => player.DistanceTraveled;
 
         public IReadOnlyList<RacerProgress> FinishOrder => finishOrder;
@@ -88,6 +88,11 @@ namespace PenguinLife.Sledding
 
             if (jump != null)
                 jump.enabled = false;
+        }
+
+        public int GetPlacement(RacerProgress racer)
+        {
+            return finishOrder.IndexOf(racer) + 1;
         }
     }
 }

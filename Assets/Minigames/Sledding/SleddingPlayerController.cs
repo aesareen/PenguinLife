@@ -30,24 +30,30 @@ namespace PenguinLife.Sledding
             if (keyboard == null)
                 return;
 
-            if (keyboard.leftArrowKey.wasPressedThisFrame)
-                currentLane--;
+            bool reachedLane = transform.position == GetLanePosition(currentLane);
 
-            if (keyboard.rightArrowKey.wasPressedThisFrame)
-                currentLane++;
+            bool goLeft = keyboard.leftArrowKey.wasPressedThisFrame
+                || (reachedLane && keyboard.leftArrowKey.isPressed);
+            bool goRight = keyboard.rightArrowKey.wasPressedThisFrame
+                || (reachedLane && keyboard.rightArrowKey.isPressed);
 
-            currentLane = Mathf.Clamp(currentLane, 0, LaneCount - 1);
-
-            Vector3 targetPosition = startingPosition
-                + laneDirection
-                * laneSpacing
-                * (currentLane - StartingLane);
+            if (goLeft != goRight)
+            {
+                int direction = goLeft ? -1 : 1;
+                currentLane = Mathf.Clamp(currentLane + direction, 0, LaneCount - 1);
+            }
 
             transform.position = Vector3.MoveTowards(
                 transform.position,
-                targetPosition,
+                GetLanePosition(currentLane),
                 laneChangeSpeed * Time.deltaTime
             );
+        }
+
+        private Vector3 GetLanePosition(int lane)
+        {
+            return startingPosition
+                + laneDirection * laneSpacing * (lane - StartingLane);
         }
     }
 }
