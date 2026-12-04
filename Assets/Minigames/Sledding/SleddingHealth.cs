@@ -19,18 +19,18 @@ namespace PenguinLife.Sledding
 
         public PenguinHealthState CurrentState => currentState;
 
-        public void TakeDamage()
+        public void TakeDamage(bool endsRace = false)
         {
             if (currentState == PenguinHealthState.Kaput)
                 return;
 
-            if (currentState == PenguinHealthState.Healthy)
-                currentState = PenguinHealthState.Hurt;
-            else
+            if (endsRace || currentState == PenguinHealthState.Hurt)
                 currentState = PenguinHealthState.Kaput;
+            else
+                currentState = PenguinHealthState.Hurt;
 
             GetComponent<SleddingAppetite>()?.ResetFullness();
-            Debug.Log($"Rico's health: {currentState}", gameObject);
+            Debug.Log($"{name}'s health: {currentState}", gameObject);
             Damaged?.Invoke();
         }
 

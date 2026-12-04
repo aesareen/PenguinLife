@@ -7,6 +7,14 @@ namespace PenguinLife.Sledding
     {
         [SerializeField] private float healthySpeed = 3f;
 
+        [Min(0f)]
+        [SerializeField] private float downhillAcceleration = 0f;
+
+        [Min(0f)]
+        [SerializeField] private float maxDownhillSpeed = 6.5f;
+
+        private float downhillSpeed;
+
         [Range(0f, 1f)]
         [SerializeField] private float hurtSpeedMultiplier = 0.88f;
 
@@ -23,6 +31,11 @@ namespace PenguinLife.Sledding
 
         public float FinishTime { get; private set; }
 
+        private const float IceBoostDuration = 1.5f;
+        private const float IceSpeedMultiplier = 1.20f;
+        private float iceBoostRemaining;
+
+
         public float CurrentSpeed
         {
             get
@@ -33,10 +46,13 @@ namespace PenguinLife.Sledding
                 if (health.CurrentState == PenguinHealthState.Kaput)
                     return 0f;
 
-                if (health.CurrentState == PenguinHealthState.Hurt)
-                    return healthySpeed * hurtSpeedMultiplier;
+                float conditionMultiplier = health.CurrentState == PenguinHealthState.Hurt
+     ? hurtSpeedMultiplier
+     : (appetite != null ? appetite.SpeedMultiplier : 1f);
 
-                return healthySpeed * (appetite != null ? appetite.SpeedMultiplier : 1f);
+                float boostMultiplier = iceBoostRemaining > 0f ? IceSpeedMultiplier : 1f;
+
+                return downhillSpeed * conditionMultiplier * boostMultiplier;
             }
         }
 
@@ -44,6 +60,7 @@ namespace PenguinLife.Sledding
         {
             health = GetComponent<SleddingHealth>();
             appetite = GetComponent<SleddingAppetite>();
+            downhillSpeed = healthySpeed;
         }
 
         public void Advance(
@@ -61,6 +78,7 @@ namespace PenguinLife.Sledding
             }
 
             float speed = CurrentSpeed;
+            iceBoostRemaining = Mathf.Max(0f, iceBoostRemaining - deltaTime);
             float remainingDistance = finishDistance - distanceTraveled;
 
             if (speed > 0f && speed * deltaTime >= remainingDistance)
@@ -74,7 +92,19 @@ namespace PenguinLife.Sledding
             else
             {
                 distanceTraveled += speed * deltaTime;
+
+                float speedCap = Mathf.Max(healthySpeed, maxDownhillSpeed); // Build speed as we progress through the race
+                downhillSpeed = Mathf.MoveTowards(
+                    downhillSpeed,
+                    speedCap,
+                    downhillAcceleration * deltaTime
+                );
             }
+        }
+
+        public void ApplyIceBoost()
+        {
+            iceBoostRemaining = IceBoostDuration;
         }
     }
 }

@@ -94,7 +94,8 @@ namespace PenguinLife.Sledding
 
             foreach (CourseObstacle obstacle in obstacles)
             {
-                if (obstacle == null || obstacle.LaneMarker != movement.TargetLane ||
+                if (obstacle == null || !obstacle.isActiveAndEnabled ||
+                    !obstacle.CoversLane(movement.TargetLane) ||
                     obstacle.CourseDistance <= distance)
                     continue;
 
@@ -124,9 +125,9 @@ namespace PenguinLife.Sledding
                     continue;
 
                 bool blocked = false;
-                foreach (CourseObstacle obstacle in obstacles)
+                foreach (CourseObstacle obstacle in obstacles) // Can't get around, need to jump!
                 {
-                    if (obstacle != null && obstacle.LaneMarker == lane &&
+                    if (obstacle != null && obstacle.CoversLane(lane) &&
                         obstacle.CourseDistance > distance &&
                         obstacle.CourseDistance <= currentObstacle.CourseDistance + 1f)
                     {
@@ -145,6 +146,12 @@ namespace PenguinLife.Sledding
         public void SetObstacles(CourseObstacle[] courseObstacles)
         {
             obstacles = courseObstacles;
+        }
+
+        public void SetPersonality(float lookahead, float jumpChance)
+        {
+            lookaheadSeconds = lookahead;
+            jumpPreference = jumpChance;
         }
     }
 }

@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: aea075db6456dd34a813b9c60c7436f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2004145562935290123
+    second: puddle-snow-generated-v1_0
+  - first:
+      213: -7597432017401110321
+    second: puddle-snow-generated-v1_1
+  - first:
+      213: 1580068589170335343
+    second: puddle-snow-generated-v1_2
+  - first:
+      213: -8295111198145594794
+    second: puddle-snow-generated-v1_3
+  - first:
+      213: 6558443838316015676
+    second: puddle-snow-generated-v1_4
+  - first:
+      213: 7165469437785709056
+    second: puddle-snow-generated-v1_5
+  - first:
+      213: -4005088043253176798
+    second: puddle-snow-generated-v1_6
+  - first:
+      213: -8794003694137895772
+    second: puddle-snow-generated-v1_7
+  - first:
+      213: -2153141999600245745
+    second: puddle-snow-generated-v1_8
+  - first:
+      213: -6205478198611197502
+    second: puddle-snow-generated-v1_9
+  - first:
+      213: 2474564945397927181
+    second: puddle-snow-generated-v1_10
+  - first:
+      213: 2115799029149280770
+    second: puddle-snow-generated-v1_11
+  - first:
+      213: 7255773378043498569
+    second: puddle-snow-generated-v1_12
+  - first:
+      213: 7091035664760664831
+    second: puddle-snow-generated-v1_13
+  - first:
+      213: 7907514583638976889
+    second: puddle-snow-generated-v1_14
+  - first:
+      213: 4506385090516949067
+    second: puddle-snow-generated-v1_15
+  - first:
+      213: 4749873144843428079
+    second: puddle-snow-generated-v1_16
+  - first:
+      213: -3289640937973055887
+    second: puddle-snow-generated-v1_17
+  - first:
+      213: -730642321911177089
+    second: puddle-snow-generated-v1_18
+  - first:
+      213: -3501354280542645510
+    second: puddle-snow-generated-v1_19
+  - first:
+      213: -7108411633705263868
+    second: puddle-snow-generated-v1_20
+  - first:
+      213: 1926242003302724743
+    second: puddle-snow-generated-v1_21
+  - first:
+      213: 8407378074483949790
+    second: puddle-snow-generated-v1_22
+  - first:
+      213: -7829203990427781129
+    second: puddle-snow-generated-v1_23
+  - first:
+      213: 7023898790157566792
+    second: puddle-snow-generated-v1_24
+  - first:
+      213: 3861402221050290233
+    second: puddle-snow-generated-v1_25
+  - first:
+      213: -3638973850660350490
+    second: puddle-snow-generated-v1_26
+  - first:
+      213: 788500605266432398
+    second: puddle-snow-generated-v1_27
+  - first:
+      213: 5615084059972652733
+    second: puddle-snow-generated-v1_28
+  - first:
+      213: -8917766793639441569
+    second: puddle-snow-generated-v1_29
+  - first:
+      213: 8437774324090066539
+    second: puddle-snow-generated-v1_30
+  - first:
+      213: -7886856127266834848
+    second: puddle-snow-generated-v1_31
+  - first:
+      213: -2559267137073465831
+    second: puddle-snow-generated-v1_32
+  - first:
+      213: -6017147462270924327
+    second: puddle-snow-generated-v1_33
+  - first:
+      213: 6794542702134128191
+    second: puddle-snow-generated-v1_34
+  - first:
+      213: 3558854671503242363
+    second: puddle-snow-generated-v1_35
+  - first:
+      213: -4938505918664366336
+    second: puddle-snow-generated-v1_36
+  - first:
+      213: 6427046196659811376
+    second: puddle-snow-generated-v1_37
+  - first:
+      213: 4385067141723649272
+    second: puddle-snow-generated-v1_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_0
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 874
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09eee465c720db10800000000000000
+      internalID: 2004145562935290123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_1
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 855
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0a0a545df709690800000000000000
+      internalID: -7597432017401110321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_2
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 855
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e1042a2088de510800000000000000
+      internalID: 1580068589170335343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_3
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 862
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aba2e8058d1ec80800000000000000
+      internalID: -8295111198145594794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 850
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30fc2e3ce5440b50800000000000000
+      internalID: 6558443838316015676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_5
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 691
+        width: 144
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a92284d7cd07360800000000000000
+      internalID: 7165469437785709056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_6
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 779
+        width: 75
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226eabff4a11b68c0800000000000000
+      internalID: -4005088043253176798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_7
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 823
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a410799b3c65f580800000000000000
+      internalID: -8794003694137895772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_8
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 819
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f046ada52c08e12e0800000000000000
+      internalID: -2153141999600245745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 821
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c14956d476b1e9a0800000000000000
+      internalID: -6205478198611197502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 821
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dc31005bb675220800000000000000
+      internalID: 2474564945397927181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 821
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a2f8cc104dc5d10800000000000000
+      internalID: 2115799029149280770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 827
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940d401d17fa1b460800000000000000
+      internalID: 7255773378043498569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 690
+        width: 169
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff27faffd5b686260800000000000000
+      internalID: 7091035664760664831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 789
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979a5063e922dbd60800000000000000
+      internalID: 7907514583638976889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 805
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48116d2d55e98e30800000000000000
+      internalID: 4506385090516949067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 15
+        width: 1669
+        height: 784
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe06f869570fae140800000000000000
+      internalID: 4749873144843428079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 788
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e78850ff8d852d0800000000000000
+      internalID: -3289640937973055887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 757
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f702e98edac3cd5f0800000000000000
+      internalID: -730642321911177089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 668
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2567335d0b86fc0800000000000000
+      internalID: -3501354280542645510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_20
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 434
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d5eb7f749d95d90800000000000000
+      internalID: -7108411633705263868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_21
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 450
+        width: 102
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784bb4675e26bba10800000000000000
+      internalID: 1926242003302724743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 424
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0060680d10da470800000000000000
+      internalID: 8407378074483949790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_23
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 289
+        width: 76
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f73b7c9374195390800000000000000
+      internalID: -7829203990427781129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 158
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84343a54cb6e97160800000000000000
+      internalID: 7023898790157566792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_25
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 104
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9306b988cd4769530800000000000000
+      internalID: 3861402221050290233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_26
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 52
+        width: 197
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5547c1094cf7dc0800000000000000
+      internalID: -3638973850660350490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 65
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8116127f1151fa00800000000000000
+      internalID: 788500605266432398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_28
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 79
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbec0aad339cced40800000000000000
+      internalID: 5615084059972652733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_29
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 74
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bc85b795abd3480800000000000000
+      internalID: -8917766793639441569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_30
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 47
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66dc42ea0ff81570800000000000000
+      internalID: 8437774324090066539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_31
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 61
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066b5ab73224c8290800000000000000
+      internalID: -7886856127266834848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_32
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 64
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b7613918ab7cd0800000000000000
+      internalID: -2559267137073465831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_33
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 63
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9c236634cce7ca0800000000000000
+      internalID: -6017147462270924327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_34
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 55
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e6deba6901b4e50800000000000000
+      internalID: 6794542702134128191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_35
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 49
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74b036d777936130800000000000000
+      internalID: 3558854671503242363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_36
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 63
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007a8d44807e67bb0800000000000000
+      internalID: -4938505918664366336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_37
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 50
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034fee2c674713950800000000000000
+      internalID: 6427046196659811376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: puddle-snow-generated-v1_38
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4fca21553eadc30800000000000000
+      internalID: 4385067141723649272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      puddle-snow-generated-v1_0: 2004145562935290123
+      puddle-snow-generated-v1_1: -7597432017401110321
+      puddle-snow-generated-v1_10: 2474564945397927181
+      puddle-snow-generated-v1_11: 2115799029149280770
+      puddle-snow-generated-v1_12: 7255773378043498569
+      puddle-snow-generated-v1_13: 7091035664760664831
+      puddle-snow-generated-v1_14: 7907514583638976889
+      puddle-snow-generated-v1_15: 4506385090516949067
+      puddle-snow-generated-v1_16: 4749873144843428079
+      puddle-snow-generated-v1_17: -3289640937973055887
+      puddle-snow-generated-v1_18: -730642321911177089
+      puddle-snow-generated-v1_19: -3501354280542645510
+      puddle-snow-generated-v1_2: 1580068589170335343
+      puddle-snow-generated-v1_20: -7108411633705263868
+      puddle-snow-generated-v1_21: 1926242003302724743
+      puddle-snow-generated-v1_22: 8407378074483949790
+      puddle-snow-generated-v1_23: -7829203990427781129
+      puddle-snow-generated-v1_24: 7023898790157566792
+      puddle-snow-generated-v1_25: 3861402221050290233
+      puddle-snow-generated-v1_26: -3638973850660350490
+      puddle-snow-generated-v1_27: 788500605266432398
+      puddle-snow-generated-v1_28: 5615084059972652733
+      puddle-snow-generated-v1_29: -8917766793639441569
+      puddle-snow-generated-v1_3: -8295111198145594794
+      puddle-snow-generated-v1_30: 8437774324090066539
+      puddle-snow-generated-v1_31: -7886856127266834848
+      puddle-snow-generated-v1_32: -2559267137073465831
+      puddle-snow-generated-v1_33: -6017147462270924327
+      puddle-snow-generated-v1_34: 6794542702134128191
+      puddle-snow-generated-v1_35: 3558854671503242363
+      puddle-snow-generated-v1_36: -4938505918664366336
+      puddle-snow-generated-v1_37: 6427046196659811376
+      puddle-snow-generated-v1_38: 4385067141723649272
+      puddle-snow-generated-v1_4: 6558443838316015676
+      puddle-snow-generated-v1_5: 7165469437785709056
+      puddle-snow-generated-v1_6: -4005088043253176798
+      puddle-snow-generated-v1_7: -8794003694137895772
+      puddle-snow-generated-v1_8: -2153141999600245745
+      puddle-snow-generated-v1_9: -6205478198611197502
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

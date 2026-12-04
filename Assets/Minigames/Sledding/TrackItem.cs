@@ -7,7 +7,8 @@ namespace PenguinLife.Sledding
     public enum TrackItemType
     {
         Obstacle,
-        Fish
+        Fish,
+        IceBoost
     }
 
     public class TrackItem : MonoBehaviour
@@ -16,6 +17,10 @@ namespace PenguinLife.Sledding
 
         [SerializeField] private bool canJumpOver = true;
         [SerializeField] private float clearanceHeight = 0.35f;
+
+        [SerializeField] private bool endsRaceOnHit;
+
+        public bool EndsRaceOnHit => endsRaceOnHit;
 
         public TrackItemType ItemType => itemType;
         public bool CanJumpOver => canJumpOver;
