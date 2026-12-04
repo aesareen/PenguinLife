@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: 1a9acba20ecfb4f7a9f1a6ee394d2386
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8614484898520265269
+    second: Pixel Art Shop Prompt Badge-2_0
+  - first:
+      213: -7026152230604669533
+    second: Pixel Art Shop Prompt Badge-2_1
+  - first:
+      213: 534841108482181842
+    second: Pixel Art Shop Prompt Badge-2_2
+  - first:
+      213: 8335842021580799549
+    second: Pixel Art Shop Prompt Badge-2_3
+  - first:
+      213: -8783407538360290745
+    second: Pixel Art Shop Prompt Badge-2_4
+  - first:
+      213: -2051236277454078631
+    second: Pixel Art Shop Prompt Badge-2_5
+  - first:
+      213: -3134557559975221207
+    second: Pixel Art Shop Prompt Badge-2_6
+  - first:
+      213: 435391188132201398
+    second: Pixel Art Shop Prompt Badge-2_7
+  - first:
+      213: 7218003473848604605
+    second: Pixel Art Shop Prompt Badge-2_8
+  - first:
+      213: 4886806878927692124
+    second: Pixel Art Shop Prompt Badge-2_9
+  - first:
+      213: -9167787791283068176
+    second: Pixel Art Shop Prompt Badge-2_10
+  - first:
+      213: 2540347967501490712
+    second: Pixel Art Shop Prompt Badge-2_11
+  - first:
+      213: -6130885742454807476
+    second: Pixel Art Shop Prompt Badge-2_12
+  - first:
+      213: 8359281321554140876
+    second: Pixel Art Shop Prompt Badge-2_13
+  - first:
+      213: -8367432439533412289
+    second: Pixel Art Shop Prompt Badge-2_14
+  - first:
+      213: -7980253194485725261
+    second: Pixel Art Shop Prompt Badge-2_15
+  - first:
+      213: 8367055364709537988
+    second: Pixel Art Shop Prompt Badge-2_16
+  - first:
+      213: -1079453439472650988
+    second: Pixel Art Shop Prompt Badge-2_17
+  - first:
+      213: -6237009858400323429
+    second: Pixel Art Shop Prompt Badge-2_18
+  - first:
+      213: 5349461753306138387
+    second: Pixel Art Shop Prompt Badge-2_19
+  - first:
+      213: 8242094757941636275
+    second: Pixel Art Shop Prompt Badge-2_20
+  - first:
+      213: -4789699901197181854
+    second: Pixel Art Shop Prompt Badge-2_21
+  - first:
+      213: -7098703638369687448
+    second: Pixel Art Shop Prompt Badge-2_22
+  - first:
+      213: -2467025044570122090
+    second: Pixel Art Shop Prompt Badge-2_23
+  - first:
+      213: -8077262559532888386
+    second: Pixel Art Shop Prompt Badge-2_24
+  - first:
+      213: -4473813858961951824
+    second: Pixel Art Shop Prompt Badge-2_25
+  - first:
+      213: 5740819231252221790
+    second: Pixel Art Shop Prompt Badge-2_26
+  - first:
+      213: 9001165336392401214
+    second: Pixel Art Shop Prompt Badge-2_27
+  - first:
+      213: -83995619834346630
+    second: Pixel Art Shop Prompt Badge-2_28
+  - first:
+      213: 9182571848242489575
+    second: Pixel Art Shop Prompt Badge-2_29
+  - first:
+      213: 3368569181568412615
+    second: Pixel Art Shop Prompt Badge-2_30
+  - first:
+      213: 5941778687866774214
+    second: Pixel Art Shop Prompt Badge-2_31
+  - first:
+      213: -6119304554370026702
+    second: Pixel Art Shop Prompt Badge-2_32
+  - first:
+      213: -3804265991433127242
+    second: Pixel Art Shop Prompt Badge-2_33
+  - first:
+      213: -2568808936478551198
+    second: Pixel Art Shop Prompt Badge-2_34
+  - first:
+      213: -6628423285240092490
+    second: Pixel Art Shop Prompt Badge-2_35
+  - first:
+      213: 4153784968485154263
+    second: Pixel Art Shop Prompt Badge-2_36
+  - first:
+      213: 9140464361690454998
+    second: Pixel Art Shop Prompt Badge-2_37
+  - first:
+      213: 722722211619551519
+    second: Pixel Art Shop Prompt Badge-2_38
+  - first:
+      213: 3026533547574772975
+    second: Pixel Art Shop Prompt Badge-2_39
+  - first:
+      213: 4139706764829955372
+    second: Pixel Art Shop Prompt Badge-2_40
+  - first:
+      213: -5105539452335293651
+    second: Pixel Art Shop Prompt Badge-2_41
+  - first:
+      213: -4886700276816063355
+    second: Pixel Art Shop Prompt Badge-2_42
+  - first:
+      213: -9220901113193264968
+    second: Pixel Art Shop Prompt Badge-2_43
+  - first:
+      213: -3380041587787611973
+    second: Pixel Art Shop Prompt Badge-2_44
+  - first:
+      213: 5485082118384038041
+    second: Pixel Art Shop Prompt Badge-2_45
+  - first:
+      213: 8681588611668115653
+    second: Pixel Art Shop Prompt Badge-2_46
+  - first:
+      213: 1885877466526018877
+    second: Pixel Art Shop Prompt Badge-2_47
+  - first:
+      213: 7859005487591383922
+    second: Pixel Art Shop Prompt Badge-2_48
+  - first:
+      213: -6286392504207273376
+    second: Pixel Art Shop Prompt Badge-2_49
+  - first:
+      213: 652447121369640068
+    second: Pixel Art Shop Prompt Badge-2_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1521
+        height: 1011
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd8bb450a3337880800000000000000
+      internalID: -8614484898520265269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 990
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad7dfcb5c71e7e90800000000000000
+      internalID: -7026152230604669533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_2
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 647
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da4b5a87232c6700800000000000000
+      internalID: 534841108482181842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_3
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 663
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ef818472cdea370800000000000000
+      internalID: 8335842021580799549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_4
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 633
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742fb8e51611b1680800000000000000
+      internalID: -8783407538360290745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 640
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d74fb397b8883e0800000000000000
+      internalID: -2051236277454078631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_6
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 643
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92869adb180df74d0800000000000000
+      internalID: -3134557559975221207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_7
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 583
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b384f29af1da0600800000000000000
+      internalID: 435391188132201398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_8
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 583
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db71846baef7b2460800000000000000
+      internalID: 7218003473848604605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_9
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 533
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51ab6807fc61d340800000000000000
+      internalID: 4886806878927692124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_10
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 546
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2e86ca39975c080800000000000000
+      internalID: -9167787791283068176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_11
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 533
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81adfc06401214320800000000000000
+      internalID: 2540347967501490712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_12
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 529
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44697a66e7baeaa0800000000000000
+      internalID: -6130885742454807476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_13
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 482
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccedac49212220470800000000000000
+      internalID: 8359281321554140876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_14
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 495
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30e78f5788e0eb80800000000000000
+      internalID: -8367432439533412289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_15
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 495
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b780053002704190800000000000000
+      internalID: -7980253194485725261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_16
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 487
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8d98d0680cd1470800000000000000
+      internalID: 8367055364709537988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_17
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 479
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415b8a4e0d20501f0800000000000000
+      internalID: -1079453439472650988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_18
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 453
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9870713490b179a0800000000000000
+      internalID: -6237009858400323429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_19
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 436
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317c9593f1b1d3a40800000000000000
+      internalID: 5349461753306138387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_20
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 391
+        width: 39
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc683c838dc16270800000000000000
+      internalID: 8242094757941636275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_21
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 455
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c1b681151978db0800000000000000
+      internalID: -4789699901197181854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_22
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 438
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868a335c6a65c7d90800000000000000
+      internalID: -7098703638369687448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_23
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 417
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698d766facd53cdd0800000000000000
+      internalID: -2467025044570122090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_24
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 415
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebeca7d4f7cc7ef80800000000000000
+      internalID: -8077262559532888386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_25
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 390
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b37a51aff1d9e1c0800000000000000
+      internalID: -4473813858961951824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_26
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 323
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f0586bcac7baf40800000000000000
+      internalID: 5740819231252221790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_27
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 327
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e318a38ee209aec70800000000000000
+      internalID: 9001165336392401214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_28
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 321
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73c515cd6695def0800000000000000
+      internalID: -83995619834346630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_29
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 239
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8eef2d17c0f6f70800000000000000
+      internalID: 9182571848242489575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_30
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 199
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cba6bcb2df8fbe20800000000000000
+      internalID: 3368569181568412615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_31
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 174
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c229485c30757250800000000000000
+      internalID: 5941778687866774214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_32
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 151
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2333854edecd31ba0800000000000000
+      internalID: -6119304554370026702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 143
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba77859c38843bc0800000000000000
+      internalID: -3804265991433127242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_34
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 126
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263d855e1e1c95cd0800000000000000
+      internalID: -2568808936478551198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_35
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 49
+        width: 55
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b82656142c1304a0800000000000000
+      internalID: -6628423285240092490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_36
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 45
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd2aefcb6535a930800000000000000
+      internalID: 4153784968485154263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_37
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 48
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db5da0a8e379de70800000000000000
+      internalID: 9140464361690454998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_38
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 23
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f193ed6b500a70a00800000000000000
+      internalID: 722722211619551519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_39
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 9
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe44ffbe938600a20800000000000000
+      internalID: 3026533547574772975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_40
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 9
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2598f79e51337930800000000000000
+      internalID: 4139706764829955372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_41
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 35
+        width: 55
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bffcc1bea7529b0800000000000000
+      internalID: -5105539452335293651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_42
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 39
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58453943df3fe2cb0800000000000000
+      internalID: -4886700276816063355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_43
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 41
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b88c1fba47c80080800000000000000
+      internalID: -9220901113193264968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_44
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 31
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb04fd9851ea711d0800000000000000
+      internalID: -3380041587787611973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_45
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 0
+        width: 83
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990b02e102dee1c40800000000000000
+      internalID: 5485082118384038041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_46
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c00e8468d23b7870800000000000000
+      internalID: 8681588611668115653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_47
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 67
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d6232609bfb2a10800000000000000
+      internalID: 1885877466526018877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_48
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 15
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273eab72adbc01d60800000000000000
+      internalID: 7859005487591383922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_49
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 11
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0621c0cf25f32c8a0800000000000000
+      internalID: -6286392504207273376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art Shop Prompt Badge-2_50
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 23
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ca6f73335fd0900800000000000000
+      internalID: 652447121369640068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art Shop Prompt Badge-2_0: -8614484898520265269
+      Pixel Art Shop Prompt Badge-2_1: -7026152230604669533
+      Pixel Art Shop Prompt Badge-2_10: -9167787791283068176
+      Pixel Art Shop Prompt Badge-2_11: 2540347967501490712
+      Pixel Art Shop Prompt Badge-2_12: -6130885742454807476
+      Pixel Art Shop Prompt Badge-2_13: 8359281321554140876
+      Pixel Art Shop Prompt Badge-2_14: -8367432439533412289
+      Pixel Art Shop Prompt Badge-2_15: -7980253194485725261
+      Pixel Art Shop Prompt Badge-2_16: 8367055364709537988
+      Pixel Art Shop Prompt Badge-2_17: -1079453439472650988
+      Pixel Art Shop Prompt Badge-2_18: -6237009858400323429
+      Pixel Art Shop Prompt Badge-2_19: 5349461753306138387
+      Pixel Art Shop Prompt Badge-2_2: 534841108482181842
+      Pixel Art Shop Prompt Badge-2_20: 8242094757941636275
+      Pixel Art Shop Prompt Badge-2_21: -4789699901197181854
+      Pixel Art Shop Prompt Badge-2_22: -7098703638369687448
+      Pixel Art Shop Prompt Badge-2_23: -2467025044570122090
+      Pixel Art Shop Prompt Badge-2_24: -8077262559532888386
+      Pixel Art Shop Prompt Badge-2_25: -4473813858961951824
+      Pixel Art Shop Prompt Badge-2_26: 5740819231252221790
+      Pixel Art Shop Prompt Badge-2_27: 9001165336392401214
+      Pixel Art Shop Prompt Badge-2_28: -83995619834346630
+      Pixel Art Shop Prompt Badge-2_29: 9182571848242489575
+      Pixel Art Shop Prompt Badge-2_3: 8335842021580799549
+      Pixel Art Shop Prompt Badge-2_30: 3368569181568412615
+      Pixel Art Shop Prompt Badge-2_31: 5941778687866774214
+      Pixel Art Shop Prompt Badge-2_32: -6119304554370026702
+      Pixel Art Shop Prompt Badge-2_33: -3804265991433127242
+      Pixel Art Shop Prompt Badge-2_34: -2568808936478551198
+      Pixel Art Shop Prompt Badge-2_35: -6628423285240092490
+      Pixel Art Shop Prompt Badge-2_36: 4153784968485154263
+      Pixel Art Shop Prompt Badge-2_37: 9140464361690454998
+      Pixel Art Shop Prompt Badge-2_38: 722722211619551519
+      Pixel Art Shop Prompt Badge-2_39: 3026533547574772975
+      Pixel Art Shop Prompt Badge-2_4: -8783407538360290745
+      Pixel Art Shop Prompt Badge-2_40: 4139706764829955372
+      Pixel Art Shop Prompt Badge-2_41: -5105539452335293651
+      Pixel Art Shop Prompt Badge-2_42: -4886700276816063355
+      Pixel Art Shop Prompt Badge-2_43: -9220901113193264968
+      Pixel Art Shop Prompt Badge-2_44: -3380041587787611973
+      Pixel Art Shop Prompt Badge-2_45: 5485082118384038041
+      Pixel Art Shop Prompt Badge-2_46: 8681588611668115653
+      Pixel Art Shop Prompt Badge-2_47: 1885877466526018877
+      Pixel Art Shop Prompt Badge-2_48: 7859005487591383922
+      Pixel Art Shop Prompt Badge-2_49: -6286392504207273376
+      Pixel Art Shop Prompt Badge-2_5: -2051236277454078631
+      Pixel Art Shop Prompt Badge-2_50: 652447121369640068
+      Pixel Art Shop Prompt Badge-2_6: -3134557559975221207
+      Pixel Art Shop Prompt Badge-2_7: 435391188132201398
+      Pixel Art Shop Prompt Badge-2_8: 7218003473848604605
+      Pixel Art Shop Prompt Badge-2_9: 4886806878927692124
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
