@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 6bc39021d8ae34cbaaa953ac9152dbb2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4461552336113645026
+    second: Penguin Life Upgrade Shop UI Sheet_0
+  - first:
+      213: -6108627221157446766
+    second: Penguin Life Upgrade Shop UI Sheet_1
+  - first:
+      213: -6434324990061326807
+    second: Penguin Life Upgrade Shop UI Sheet_2
+  - first:
+      213: 8792750082305817127
+    second: Penguin Life Upgrade Shop UI Sheet_3
+  - first:
+      213: -5034186979724885802
+    second: Penguin Life Upgrade Shop UI Sheet_4
+  - first:
+      213: 1943371057106432695
+    second: Penguin Life Upgrade Shop UI Sheet_5
+  - first:
+      213: 4399219811920829865
+    second: Penguin Life Upgrade Shop UI Sheet_6
+  - first:
+      213: -8045079208171562290
+    second: Penguin Life Upgrade Shop UI Sheet_7
+  - first:
+      213: 5869538046292836685
+    second: Penguin Life Upgrade Shop UI Sheet_8
+  - first:
+      213: -5428469680593388246
+    second: Penguin Life Upgrade Shop UI Sheet_9
+  - first:
+      213: 2699342732916535194
+    second: Penguin Life Upgrade Shop UI Sheet_10
+  - first:
+      213: -2137194564780495536
+    second: Penguin Life Upgrade Shop UI Sheet_11
+  - first:
+      213: -429851784600843477
+    second: Penguin Life Upgrade Shop UI Sheet_12
+  - first:
+      213: 1821639028507758694
+    second: Penguin Life Upgrade Shop UI Sheet_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shop_background
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 405
+        width: 562
+        height: 605
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e53edc163e9aed30800000000000000
+      internalID: 4461552336113645026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 403
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bf0a148ebc93ba0800000000000000
+      internalID: -6108627221157446766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 396
+        width: 435
+        height: 596
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ec9f5138fa4b6a0800000000000000
+      internalID: -6434324990061326807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 398
+        width: 453
+        height: 554
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72aff962d9f160a70800000000000000
+      internalID: 8792750082305817127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 240
+        width: 347
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d00a9c3d99f22ab0800000000000000
+      internalID: -5034186979724885802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 94
+        width: 1155
+        height: 280
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2ba951ead38fa10800000000000000
+      internalID: 1943371057106432695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 106
+        width: 266
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9add6626c1b2d0d30800000000000000
+      internalID: 4399219811920829865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 120
+        width: 482
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca9d07b5132a5090800000000000000
+      internalID: -8045079208171562290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 14
+        width: 149
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41cce441c9c47150800000000000000
+      internalID: 5869538046292836685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 14
+        width: 291
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2db04636933aa4b0800000000000000
+      internalID: -5428469680593388246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 14
+        width: 152
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fa582f9edf57520800000000000000
+      internalID: 2699342732916535194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 13
+        width: 151
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dec5eddd82752e0800000000000000
+      internalID: -2137194564780495536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 11
+        width: 154
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b8cc0541cd80af0800000000000000
+      internalID: -429851784600843477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Penguin Life Upgrade Shop UI Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 0
+        width: 259
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66051338b03c74910800000000000000
+      internalID: 1821639028507758694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a11ce725a2d684763957400b85ee836d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Penguin Life Upgrade Shop UI Sheet_1: -6108627221157446766
+      Penguin Life Upgrade Shop UI Sheet_10: 2699342732916535194
+      Penguin Life Upgrade Shop UI Sheet_11: -2137194564780495536
+      Penguin Life Upgrade Shop UI Sheet_12: -429851784600843477
+      Penguin Life Upgrade Shop UI Sheet_13: 1821639028507758694
+      Penguin Life Upgrade Shop UI Sheet_2: -6434324990061326807
+      Penguin Life Upgrade Shop UI Sheet_3: 8792750082305817127
+      Penguin Life Upgrade Shop UI Sheet_4: -5034186979724885802
+      Penguin Life Upgrade Shop UI Sheet_5: 1943371057106432695
+      Penguin Life Upgrade Shop UI Sheet_6: 4399219811920829865
+      Penguin Life Upgrade Shop UI Sheet_7: -8045079208171562290
+      Penguin Life Upgrade Shop UI Sheet_8: 5869538046292836685
+      Penguin Life Upgrade Shop UI Sheet_9: -5428469680593388246
+      Shop_background: 4461552336113645026
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
