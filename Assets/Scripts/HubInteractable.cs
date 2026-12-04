@@ -7,6 +7,7 @@ public class HubInteractable : MonoBehaviour
     public GameObject interactionPanel;
     public GameObject interactionIcon;
     public string buildingName = "Shop";
+    [SerializeField] private GameObject sleddingInstructionsPanel;
 
     [Header("Visuals")]
     public SpriteRenderer buildingSprite;
@@ -26,6 +27,9 @@ public class HubInteractable : MonoBehaviour
 
         if (interactionPanel != null)
             interactionPanel.SetActive(false);
+
+        if (sleddingInstructionsPanel != null)
+            sleddingInstructionsPanel.SetActive(false);
 
         if (interactionIcon != null)
             interactionIcon.SetActive(false);
@@ -52,12 +56,10 @@ public class HubInteractable : MonoBehaviour
         // Open or close the panel using E
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            if (interactionPanel != null)
-            {
-                interactionPanel.SetActive(
-                    !interactionPanel.activeSelf
-                );
-            }
+            if (IsPanelOpen)
+                ClosePanel();
+            else if (interactionPanel != null)
+                interactionPanel.SetActive(true);
 
             UpdateInteractionIcon();
         }
@@ -96,23 +98,42 @@ public class HubInteractable : MonoBehaviour
         if (interactionIcon == null)
             return;
 
-        bool panelOpen = interactionPanel != null &&
-                         interactionPanel.activeSelf;
-
         bool showIcon = playerNearby &&
-                        !panelOpen &&
+                        !IsPanelOpen &&
                         Time.timeScale > 0f;
 
         if (interactionIcon.activeSelf != showIcon)
             interactionIcon.SetActive(showIcon);
     }
 
+    private bool IsPanelOpen =>
+        (interactionPanel != null && interactionPanel.activeSelf) ||
+        (sleddingInstructionsPanel != null && sleddingInstructionsPanel.activeSelf);
+
     public void ClosePanel()
     {
         if (interactionPanel != null)
             interactionPanel.SetActive(false);
 
+        if (sleddingInstructionsPanel != null)
+            sleddingInstructionsPanel.SetActive(false);
+
         UpdateInteractionIcon();
+    }
+
+    public void ShowSleddingInstructions()
+    {
+        if (sleddingInstructionsPanel == null)
+            return;
+
+        interactionPanel.SetActive(false);
+        sleddingInstructionsPanel.SetActive(true);
+    }
+
+    public void BackToEvents()
+    {
+        sleddingInstructionsPanel.SetActive(false);
+        interactionPanel.SetActive(true);
     }
 
     public void PlaySledding()
