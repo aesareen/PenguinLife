@@ -1,13 +1,11 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
-using TMPro;
 
 public class HubInteractable : MonoBehaviour
 {
     [Header("UI")]
     public GameObject interactionPanel;
-    public TMP_Text interactionPrompt;
+    public GameObject interactionIcon;
     public string buildingName = "Shop";
 
     [Header("Visuals")]
@@ -27,24 +25,40 @@ public class HubInteractable : MonoBehaviour
 
         if (interactionPanel != null)
             interactionPanel.SetActive(false);
+
+        if (interactionIcon != null)
+            interactionIcon.SetActive(false);
     }
 
     void Update()
     {
+        UpdateInteractionIcon();
+
         if (!playerNearby || Keyboard.current == null)
             return;
 
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
-        {
-            if (interactionPanel != null)
-                interactionPanel.SetActive(
-                    !interactionPanel.activeSelf
-                );
-        }
-
+        // Close the interaction panel with Escape
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             ClosePanel();
+            return;
+        }
+
+        // Prevent interaction while the game is paused
+        if (Time.timeScale == 0f)
+            return;
+
+        // Open or close the panel using E
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            if (interactionPanel != null)
+            {
+                interactionPanel.SetActive(
+                    !interactionPanel.activeSelf
+                );
+            }
+
+            UpdateInteractionIcon();
         }
     }
 
@@ -58,13 +72,7 @@ public class HubInteractable : MonoBehaviour
         if (buildingSprite != null)
             buildingSprite.color = highlightColor;
 
-        if (interactionPrompt != null)
-        {
-            interactionPrompt.text =
-                "Press SPACE to open " + buildingName;
-
-            interactionPrompt.gameObject.SetActive(true);
-        }
+        UpdateInteractionIcon();
     }
 
     void OnTriggerExit2D(Collider2D other)
@@ -77,15 +85,31 @@ public class HubInteractable : MonoBehaviour
         if (buildingSprite != null)
             buildingSprite.color = originalColor;
 
-        if (interactionPrompt != null)
-            interactionPrompt.gameObject.SetActive(false);
-
         ClosePanel();
+        UpdateInteractionIcon();
+    }
+
+    private void UpdateInteractionIcon()
+    {
+        if (interactionIcon == null)
+            return;
+
+        bool panelOpen = interactionPanel != null &&
+                         interactionPanel.activeSelf;
+
+        bool showIcon = playerNearby &&
+                        !panelOpen &&
+                        Time.timeScale > 0f;
+
+        if (interactionIcon.activeSelf != showIcon)
+            interactionIcon.SetActive(showIcon);
     }
 
     public void ClosePanel()
     {
         if (interactionPanel != null)
             interactionPanel.SetActive(false);
+
+        UpdateInteractionIcon();
     }
 }

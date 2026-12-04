@@ -360,17 +360,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.04890442, y: -2.4070077}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    oldSize: {x: 21.72, y: 7.0234275}
+    newSize: {x: 21.72, y: 7.0234275}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 21.638027, y: 0.6239052}
   m_EdgeRadius: 0
 --- !u!212 &42403411
 SpriteRenderer:
@@ -421,12 +421,12 @@ SpriteRenderer:
   m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.1333333, g: 0.5450981, b: 0.1333333, a: 1}
+  m_Sprite: {fileID: 9056050542962663199, guid: 8f25c613d94764adab07bcc679da8d53, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 21.72, y: 7.0234275}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -441,8 +441,8 @@ Transform:
   m_GameObject: {fileID: 42403409}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.4, y: -10.8, z: 0}
-  m_LocalScale: {x: 100.269554, y: 15, z: 1}
+  m_LocalPosition: {x: 2.3516, y: 3.32, z: 0}
+  m_LocalScale: {x: 2.3294938, y: 3.0291426, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1804,7 +1804,7 @@ Transform:
   m_GameObject: {fileID: 492956447}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 5.4, y: -0.8, z: 0}
+  m_LocalPosition: {x: 10.41, y: 0.14, z: 0}
   m_LocalScale: {x: 6.329042, y: 6.329042, z: 0.7445932}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1823,7 +1823,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HubInteractable
   interactionPanel: {fileID: 683003333}
-  interactionPrompt: {fileID: 952990679}
+  interactionIcon: {fileID: 0}
   buildingName: EventsKiosk
   buildingSprite: {fileID: 492956449}
   highlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
@@ -2922,8 +2922,8 @@ Transform:
   m_GameObject: {fileID: 656224883}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 0, z: 0}
-  m_LocalScale: {x: 0.1, y: 0.1, z: 1}
+  m_LocalPosition: {x: 0, y: 0.56, z: 0}
+  m_LocalScale: {x: 0.3073415, y: 0.33895218, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 786660888}
@@ -4982,8 +4982,8 @@ Transform:
   m_GameObject: {fileID: 1211204654}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -14.4064, y: 2.4104, z: 0}
-  m_LocalScale: {x: 1.3757333, y: 1.8024694, z: 1}
+  m_LocalPosition: {x: -15.06, y: 1.36, z: 0}
+  m_LocalScale: {x: 1.0567776, y: 1.3315201, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1382547004}
@@ -5001,7 +5001,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HubInteractable
   interactionPanel: {fileID: 612619696}
-  interactionPrompt: {fileID: 952990679}
+  interactionIcon: {fileID: 786660887}
   buildingName: Shop
   buildingSprite: {fileID: 1211204656}
   highlightColor: {r: 1, g: 1, b: 1, a: 1}
