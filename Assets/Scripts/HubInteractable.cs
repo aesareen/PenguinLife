@@ -10,6 +10,7 @@ public class HubInteractable : MonoBehaviour
 
     [Header("Visuals")]
     public SpriteRenderer buildingSprite;
+    public bool disableHighlight;
     public Color highlightColor = Color.yellow;
 
     private Color originalColor;
@@ -20,7 +21,7 @@ public class HubInteractable : MonoBehaviour
         if (buildingSprite == null)
             buildingSprite = GetComponent<SpriteRenderer>();
 
-        if (buildingSprite != null)
+        if (!disableHighlight && buildingSprite != null)
             originalColor = buildingSprite.color;
 
         if (interactionPanel != null)
@@ -69,10 +70,11 @@ public class HubInteractable : MonoBehaviour
 
         playerNearby = true;
 
-        if (buildingSprite != null)
+        if (!disableHighlight && buildingSprite != null)
             buildingSprite.color = highlightColor;
 
         UpdateInteractionIcon();
+        
     }
 
     void OnTriggerExit2D(Collider2D other)
@@ -82,7 +84,7 @@ public class HubInteractable : MonoBehaviour
 
         playerNearby = false;
 
-        if (buildingSprite != null)
+        if (!disableHighlight && buildingSprite != null)
             buildingSprite.color = originalColor;
 
         ClosePanel();

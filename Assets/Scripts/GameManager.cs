@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using PenguinLife.Persistence;
 
 public class GameManager : MonoBehaviour
 {
@@ -56,39 +57,42 @@ public class GameManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
-        Fish = startingFish;
+        ApplySavedWallet(FishSaveSystem.Initialize(startingFish, sledSpeedLevel, fishingBaitLevel));
+        FishSaveSystem.WalletChanged += ApplySavedWallet;
+    }
+
+    private void ApplySavedWallet(FishWallet wallet)
+    {
+        Fish = wallet.Balance;
+        sledSpeedLevel = wallet.SledLevel;
+        fishingBaitLevel = wallet.BaitLevel;
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance != this) return;
+        FishSaveSystem.WalletChanged -= ApplySavedWallet;
+        Instance = null;
     }
 
     public bool SpendFish(int amount)
     {
-        if (amount < 0 || Fish < amount)
-            return false;
-
-        Fish -= amount;
-        return true;
+        return FishSaveSystem.SpendFish(amount);
     }
 
     public void AddFish(int amount)
     {
         if (amount > 0)
-            Fish += amount;
+            FishSaveSystem.AddFish(amount);
     }
 
     public bool BuySledUpgrade()
     {
-        if (!SpendFish(SledUpgradeCost))
-            return false;
-
-        sledSpeedLevel++;
-        return true;
+        return FishSaveSystem.BuyUpgrade(SledUpgradeCost, "sled");
     }
 
     public bool BuyFishingUpgrade()
     {
-        if (!SpendFish(FishingUpgradeCost))
-            return false;
-
-        fishingBaitLevel++;
-        return true;
+        return FishSaveSystem.BuyUpgrade(FishingUpgradeCost, "bait");
     }
 }

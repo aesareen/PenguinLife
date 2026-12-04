@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using PenguinLife.Persistence;
 
 namespace PenguinLife.Sledding
 {
@@ -15,6 +16,7 @@ namespace PenguinLife.Sledding
 
         private float raceTime;
         private bool playerRunEnded;
+        private readonly string rewardRoundId = System.Guid.NewGuid().ToString("N");
 
         private readonly List<RacerProgress> finishOrder =
             new List<RacerProgress>();
@@ -47,6 +49,10 @@ namespace PenguinLife.Sledding
 
             if (!playerRunEnded && player.HasEnded)
             {
+                int placement = player.Finished ? GetPlacement(player) : 0;
+                int earnedFish = SleddingFishRewards.ForPlacement(placement);
+                FishSaveSystem.RecordReward(rewardRoundId, "Sledding", earnedFish, placement,
+                    player.Finished ? "finished" : "wiped_out");
                 playerRunEnded = true;
                 spawner.enabled = false;
             }

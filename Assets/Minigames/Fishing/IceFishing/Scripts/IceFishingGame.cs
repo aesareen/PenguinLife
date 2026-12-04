@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using PenguinLife.Persistence;
 
 namespace PenguinLife.IceFishing
 {
@@ -63,6 +64,7 @@ namespace PenguinLife.IceFishing
         float countdown;
         List<Fisher> ranking = new List<Fisher>();
         int coinsEarned;
+        private string rewardRoundId;
         bool newHighScore;
 
         class Popup { public Vector2 pos; public string text; public Color color; public float t; }
@@ -233,6 +235,7 @@ namespace PenguinLife.IceFishing
         {
             difficulty = d;
             StopAllCoroutines();
+            rewardRoundId = System.Guid.NewGuid().ToString("N");
 
             float react = 1f, noise = 1f, speed = 1f;
             if (d == Difficulty.Easy) { react = 1.4f; noise = 1.6f; speed = 0.85f; }
@@ -370,12 +373,13 @@ namespace PenguinLife.IceFishing
 
         void EndRound()
         {
-            State = GameState.Results;
+            if (State == GameState.Results) return;
             ranking = fishers.OrderByDescending(f => f.Score).ThenByDescending(f => f.FishCaught).ToList();
 
             int place = ranking.IndexOf(player);
-            coinsEarned = place < coinRewards.Length ? coinRewards[place] : 0;
-            PlayerPrefs.SetInt(SaveKeys.Coins, PlayerPrefs.GetInt(SaveKeys.Coins, 0) + coinsEarned);
+            coinsEarned = place >= 0 && place < coinRewards.Length ? coinRewards[place] : 0;
+            FishSaveSystem.RecordReward(rewardRoundId, "IceFishing", coinsEarned, place + 1, "finished");
+            State = GameState.Results;
 
             int hs = PlayerPrefs.GetInt(SaveKeys.IceFishingHighScore, 0);
             newHighScore = player.Score > hs;
