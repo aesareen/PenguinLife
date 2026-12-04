@@ -112,4 +112,30 @@ public class HubInteractable : MonoBehaviour
 
         UpdateInteractionIcon();
     }
+
+    public void PlaySledding()
+    {
+        if (GameManager.Instance == null)
+        {
+            Debug.LogError("No GameManager exists in the scene.", this);
+            return;
+        }
+
+        Time.timeScale = 1f;
+        GameManager.Instance.LoadSledRacing();
+    }
+
+    public void PlayIceFishing()
+    {
+        if (GameManager.Instance == null)
+        {
+            Debug.LogError("No GameManager exists in the scene.", this);
+            return;
+        }
+
+        Time.timeScale = 1f;
+        GameManager.Instance.LoadIceFishing();
+    }
+
+
 }

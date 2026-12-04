@@ -1,0 +1,1690 @@
+fileFormatVersion: 2
+guid: 9d80c6fea53d3ad44b704cf0bd81562c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -192647280697989712
+    second: rock-snow-generated-v1_0
+  - first:
+      213: 8002028093496038710
+    second: rock-snow-generated-v1_1
+  - first:
+      213: 6068359944755964366
+    second: rock-snow-generated-v1_2
+  - first:
+      213: -7012285501915749020
+    second: rock-snow-generated-v1_3
+  - first:
+      213: -8961335273277765897
+    second: rock-snow-generated-v1_4
+  - first:
+      213: 9128353028011638178
+    second: rock-snow-generated-v1_5
+  - first:
+      213: -656466414882410645
+    second: rock-snow-generated-v1_6
+  - first:
+      213: -1588785393370225482
+    second: rock-snow-generated-v1_7
+  - first:
+      213: 2955478887705903959
+    second: rock-snow-generated-v1_8
+  - first:
+      213: 7523336272188070248
+    second: rock-snow-generated-v1_9
+  - first:
+      213: 7004251121906058002
+    second: rock-snow-generated-v1_10
+  - first:
+      213: 4835589665233023759
+    second: rock-snow-generated-v1_11
+  - first:
+      213: 5517706095123047917
+    second: rock-snow-generated-v1_12
+  - first:
+      213: -1726266157516540043
+    second: rock-snow-generated-v1_13
+  - first:
+      213: 1245228610122122925
+    second: rock-snow-generated-v1_14
+  - first:
+      213: -1236971207260011907
+    second: rock-snow-generated-v1_15
+  - first:
+      213: -3747541616429607807
+    second: rock-snow-generated-v1_16
+  - first:
+      213: 8497721550959824237
+    second: rock-snow-generated-v1_17
+  - first:
+      213: -7703177252941436901
+    second: rock-snow-generated-v1_18
+  - first:
+      213: -3911297092975452735
+    second: rock-snow-generated-v1_19
+  - first:
+      213: 1709474119243294088
+    second: rock-snow-generated-v1_20
+  - first:
+      213: -2571309369541541374
+    second: rock-snow-generated-v1_21
+  - first:
+      213: 1281822350500694723
+    second: rock-snow-generated-v1_22
+  - first:
+      213: 7810052659164329142
+    second: rock-snow-generated-v1_23
+  - first:
+      213: 33432362083896904
+    second: rock-snow-generated-v1_24
+  - first:
+      213: -208019724703193361
+    second: rock-snow-generated-v1_25
+  - first:
+      213: 6732115663093480106
+    second: rock-snow-generated-v1_26
+  - first:
+      213: 4542635263279167500
+    second: rock-snow-generated-v1_27
+  - first:
+      213: 3470760138344197390
+    second: rock-snow-generated-v1_28
+  - first:
+      213: 1439263505101021581
+    second: rock-snow-generated-v1_29
+  - first:
+      213: -151790282754453537
+    second: rock-snow-generated-v1_30
+  - first:
+      213: -7701672563938476581
+    second: rock-snow-generated-v1_31
+  - first:
+      213: 7072069671693752330
+    second: rock-snow-generated-v1_32
+  - first:
+      213: 3628449926464973346
+    second: rock-snow-generated-v1_33
+  - first:
+      213: 8657175692713017277
+    second: rock-snow-generated-v1_34
+  - first:
+      213: -2815107835513584457
+    second: rock-snow-generated-v1_35
+  - first:
+      213: -5011757856405307482
+    second: rock-snow-generated-v1_36
+  - first:
+      213: 504234975200610697
+    second: rock-snow-generated-v1_37
+  - first:
+      213: -5720945781996236516
+    second: rock-snow-generated-v1_38
+  - first:
+      213: 9131733178710109693
+    second: rock-snow-generated-v1_39
+  - first:
+      213: -5310351246041675730
+    second: rock-snow-generated-v1_40
+  - first:
+      213: 5892297076408318401
+    second: rock-snow-generated-v1_41
+  - first:
+      213: -2498043131159787135
+    second: rock-snow-generated-v1_42
+  - first:
+      213: -5833075781698973049
+    second: rock-snow-generated-v1_43
+  - first:
+      213: 4151929179055752856
+    second: rock-snow-generated-v1_44
+  - first:
+      213: -3750036145529042212
+    second: rock-snow-generated-v1_45
+  - first:
+      213: 4219544534878894477
+    second: rock-snow-generated-v1_46
+  - first:
+      213: 4810286342299998231
+    second: rock-snow-generated-v1_47
+  - first:
+      213: -2197703226255640298
+    second: rock-snow-generated-v1_48
+  - first:
+      213: 7831048198220189033
+    second: rock-snow-generated-v1_49
+  - first:
+      213: -6274062652348333475
+    second: rock-snow-generated-v1_50
+  - first:
+      213: -2508862926732282683
+    second: rock-snow-generated-v1_51
+  - first:
+      213: -2391985900276652145
+    second: rock-snow-generated-v1_52
+  - first:
+      213: 6343204757151226480
+    second: rock-snow-generated-v1_53
+  - first:
+      213: -7878920624475103870
+    second: rock-snow-generated-v1_54
+  - first:
+      213: 1085168724010819366
+    second: rock-snow-generated-v1_55
+  - first:
+      213: 6628512208199995223
+    second: rock-snow-generated-v1_56
+  - first:
+      213: 9141734541935662310
+    second: rock-snow-generated-v1_57
+  - first:
+      213: -2076692912620190787
+    second: rock-snow-generated-v1_58
+  - first:
+      213: -3387673148067435356
+    second: rock-snow-generated-v1_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1259
+        height: 1190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b52d03a154935df0800000000000000
+      internalID: -192647280697989712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_1
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 905
+        width: 153
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635178b872aec0f60800000000000000
+      internalID: 8002028093496038710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_2
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 992
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9636cd735273450800000000000000
+      internalID: 6068359944755964366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1002
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465a0ba1d7b5fae90800000000000000
+      internalID: -7012285501915749020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_4
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 988
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6c9135c01f2a380800000000000000
+      internalID: -8961335273277765897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_5
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 994
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adbef207bc6eae70800000000000000
+      internalID: 9128353028011638178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_6
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 986
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fa5f51643c3e6f0800000000000000
+      internalID: -656466414882410645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 986
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4a6db3a1083f9e0800000000000000
+      internalID: -1588785393370225482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_8
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 863
+        width: 177
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75380eab368f30920800000000000000
+      internalID: 2955478887705903959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_9
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 936
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869d49daa72486860800000000000000
+      internalID: 7523336272188070248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_10
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 905
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21387d60949143160800000000000000
+      internalID: 7004251121906058002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_11
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 921
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03b3c33e277b1340800000000000000
+      internalID: 4835589665233023759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_12
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 920
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de521de9574d29c40800000000000000
+      internalID: 5517706095123047917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_13
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 924
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577b27d63121b08e0800000000000000
+      internalID: -1726266157516540043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_14
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 922
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da68b7ac2d0f74110800000000000000
+      internalID: 1245228610122122925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_15
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 907
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7281e1ad3565dee0800000000000000
+      internalID: -1236971207260011907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_16
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 880
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18458b351ce0efbc0800000000000000
+      internalID: -3747541616429607807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_17
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 905
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d442d4ab8fde570800000000000000
+      internalID: 8497721550959824237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_18
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 881
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b186e840a11d81590800000000000000
+      internalID: -7703177252941436901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 891
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd1e22540848b9c0800000000000000
+      internalID: -3911297092975452735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_20
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 694
+        width: 110
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885683e77a549b710800000000000000
+      internalID: 1709474119243294088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_21
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 812
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202c7d470cfd05cd0800000000000000
+      internalID: -2571309369541541374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_22
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 673
+        width: 116
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca00cae2a2f9c110800000000000000
+      internalID: 1281822350500694723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_23
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 738
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4b59a9381e26c60800000000000000
+      internalID: 7810052659164329142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 695
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e43026e86c67000800000000000000
+      internalID: 33432362083896904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_25
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 630
+        width: 55
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6aaca9927fc1df0800000000000000
+      internalID: -208019724703193361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_26
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 666
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaab78df6874d6d50800000000000000
+      internalID: 6732115663093480106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_27
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 644
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08faeb34beaa0f30800000000000000
+      internalID: 4542635263279167500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_28
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 648
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d679af4fd9a2030800000000000000
+      internalID: 3470760138344197390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_29
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 573
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81eab7488a49f310800000000000000
+      internalID: 1439263505101021581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_30
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 569
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf8014ca8bb4edf0800000000000000
+      internalID: -151790282754453537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_31
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 580
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd331abb992e1590800000000000000
+      internalID: -7701672563938476581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 533
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a089e10a5e9052260800000000000000
+      internalID: 7072069671693752330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_33
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 532
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22aac38dbf7da5230800000000000000
+      internalID: 3628449926464973346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_34
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 501
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf3e42cc67742870800000000000000
+      internalID: 8657175692713017277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_35
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 506
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b44bc3b65abee8d0800000000000000
+      internalID: -2815107835513584457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_36
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 488
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af30b478c8a27ab0800000000000000
+      internalID: -5011757856405307482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_37
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 460
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9890924d9076ff600800000000000000
+      internalID: 504234975200610697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_38
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 466
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1158d44f1e1b90b0800000000000000
+      internalID: -5720945781996236516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_39
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 476
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd2aaca1fe6abe70800000000000000
+      internalID: 9131733178710109693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_40
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 412
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28022b5da7dd46b0800000000000000
+      internalID: -5310351246041675730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_41
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 411
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9f366e8f4a5c150800000000000000
+      internalID: 5892297076408318401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_42
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 383
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189cd95e10b255dd0800000000000000
+      internalID: -2498043131159787135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_43
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 371
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78216e34b70cc0fa0800000000000000
+      internalID: -5833075781698973049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_44
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 376
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896823a279d9e9930800000000000000
+      internalID: 4151929179055752856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_45
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 228
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdacdd28ef135fbc0800000000000000
+      internalID: -3750036145529042212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_46
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 204
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89b56bf565de8a30800000000000000
+      internalID: 4219544534878894477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_47
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 161
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71854bc31f191c240800000000000000
+      internalID: 4810286342299998231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_48
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 185
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6197d454f803081e0800000000000000
+      internalID: -2197703226255640298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_49
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 139
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d80e978d87dac60800000000000000
+      internalID: 7831048198220189033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_50
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d528b34524d0ee8a0800000000000000
+      internalID: -6274062652348333475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_51
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 102
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4b9fde57abe2dd0800000000000000
+      internalID: -2508862926732282683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_52
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 79
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87644a3f75fdced0800000000000000
+      internalID: -2391985900276652145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_53
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 66
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a119f6e17970850800000000000000
+      internalID: 6343204757151226480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_54
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d99a4bf6378a290800000000000000
+      internalID: -7878920624475103870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_55
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 47
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f570c743b4f0f00800000000000000
+      internalID: 1085168724010819366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_56
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 47
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fc917ebb43dfb50800000000000000
+      internalID: 6628512208199995223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_57
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 40
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e45ef28127fdde70800000000000000
+      internalID: 9141734541935662310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_58
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 2
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3c3bb7cca1e23e0800000000000000
+      internalID: -2076692912620190787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rock-snow-generated-v1_59
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 15
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acaf4278319cf0d0800000000000000
+      internalID: -3387673148067435356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rock-snow-generated-v1_0: -192647280697989712
+      rock-snow-generated-v1_1: 8002028093496038710
+      rock-snow-generated-v1_10: 7004251121906058002
+      rock-snow-generated-v1_11: 4835589665233023759
+      rock-snow-generated-v1_12: 5517706095123047917
+      rock-snow-generated-v1_13: -1726266157516540043
+      rock-snow-generated-v1_14: 1245228610122122925
+      rock-snow-generated-v1_15: -1236971207260011907
+      rock-snow-generated-v1_16: -3747541616429607807
+      rock-snow-generated-v1_17: 8497721550959824237
+      rock-snow-generated-v1_18: -7703177252941436901
+      rock-snow-generated-v1_19: -3911297092975452735
+      rock-snow-generated-v1_2: 6068359944755964366
+      rock-snow-generated-v1_20: 1709474119243294088
+      rock-snow-generated-v1_21: -2571309369541541374
+      rock-snow-generated-v1_22: 1281822350500694723
+      rock-snow-generated-v1_23: 7810052659164329142
+      rock-snow-generated-v1_24: 33432362083896904
+      rock-snow-generated-v1_25: -208019724703193361
+      rock-snow-generated-v1_26: 6732115663093480106
+      rock-snow-generated-v1_27: 4542635263279167500
+      rock-snow-generated-v1_28: 3470760138344197390
+      rock-snow-generated-v1_29: 1439263505101021581
+      rock-snow-generated-v1_3: -7012285501915749020
+      rock-snow-generated-v1_30: -151790282754453537
+      rock-snow-generated-v1_31: -7701672563938476581
+      rock-snow-generated-v1_32: 7072069671693752330
+      rock-snow-generated-v1_33: 3628449926464973346
+      rock-snow-generated-v1_34: 8657175692713017277
+      rock-snow-generated-v1_35: -2815107835513584457
+      rock-snow-generated-v1_36: -5011757856405307482
+      rock-snow-generated-v1_37: 504234975200610697
+      rock-snow-generated-v1_38: -5720945781996236516
+      rock-snow-generated-v1_39: 9131733178710109693
+      rock-snow-generated-v1_4: -8961335273277765897
+      rock-snow-generated-v1_40: -5310351246041675730
+      rock-snow-generated-v1_41: 5892297076408318401
+      rock-snow-generated-v1_42: -2498043131159787135
+      rock-snow-generated-v1_43: -5833075781698973049
+      rock-snow-generated-v1_44: 4151929179055752856
+      rock-snow-generated-v1_45: -3750036145529042212
+      rock-snow-generated-v1_46: 4219544534878894477
+      rock-snow-generated-v1_47: 4810286342299998231
+      rock-snow-generated-v1_48: -2197703226255640298
+      rock-snow-generated-v1_49: 7831048198220189033
+      rock-snow-generated-v1_5: 9128353028011638178
+      rock-snow-generated-v1_50: -6274062652348333475
+      rock-snow-generated-v1_51: -2508862926732282683
+      rock-snow-generated-v1_52: -2391985900276652145
+      rock-snow-generated-v1_53: 6343204757151226480
+      rock-snow-generated-v1_54: -7878920624475103870
+      rock-snow-generated-v1_55: 1085168724010819366
+      rock-snow-generated-v1_56: 6628512208199995223
+      rock-snow-generated-v1_57: 9141734541935662310
+      rock-snow-generated-v1_58: -2076692912620190787
+      rock-snow-generated-v1_59: -3387673148067435356
+      rock-snow-generated-v1_6: -656466414882410645
+      rock-snow-generated-v1_7: -1588785393370225482
+      rock-snow-generated-v1_8: 2955478887705903959
+      rock-snow-generated-v1_9: 7523336272188070248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
