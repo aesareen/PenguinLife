@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: 8496a2781f623094ebdb5c542b6e9f48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 939759697624829689
+    second: penguin-crossing-sign-v1_0
+  - first:
+      213: 5423056411375840169
+    second: penguin-crossing-sign-v1_1
+  - first:
+      213: 2903209688551662503
+    second: penguin-crossing-sign-v1_2
+  - first:
+      213: 2745901926910673764
+    second: penguin-crossing-sign-v1_3
+  - first:
+      213: 6253455068935693810
+    second: penguin-crossing-sign-v1_4
+  - first:
+      213: -2382782247954682858
+    second: penguin-crossing-sign-v1_5
+  - first:
+      213: -7563284882078205200
+    second: penguin-crossing-sign-v1_6
+  - first:
+      213: -3803519147933611692
+    second: penguin-crossing-sign-v1_7
+  - first:
+      213: 7600148521463408938
+    second: penguin-crossing-sign-v1_8
+  - first:
+      213: 5772385931254963025
+    second: penguin-crossing-sign-v1_9
+  - first:
+      213: 5048663929932101646
+    second: penguin-crossing-sign-v1_10
+  - first:
+      213: -1810779305096346239
+    second: penguin-crossing-sign-v1_11
+  - first:
+      213: 1594136552365955499
+    second: penguin-crossing-sign-v1_12
+  - first:
+      213: -2907999989737168386
+    second: penguin-crossing-sign-v1_13
+  - first:
+      213: -6342752568775284115
+    second: penguin-crossing-sign-v1_14
+  - first:
+      213: -3114393285708133169
+    second: penguin-crossing-sign-v1_15
+  - first:
+      213: 378091449858273358
+    second: penguin-crossing-sign-v1_16
+  - first:
+      213: 7585542355394514461
+    second: penguin-crossing-sign-v1_17
+  - first:
+      213: 2884054320710957311
+    second: penguin-crossing-sign-v1_18
+  - first:
+      213: -3524561580120269268
+    second: penguin-crossing-sign-v1_19
+  - first:
+      213: 675594428822376421
+    second: penguin-crossing-sign-v1_20
+  - first:
+      213: 6601883236666871962
+    second: penguin-crossing-sign-v1_21
+  - first:
+      213: -3192339039807779072
+    second: penguin-crossing-sign-v1_22
+  - first:
+      213: -3028520602130982688
+    second: penguin-crossing-sign-v1_23
+  - first:
+      213: 3390887359735358018
+    second: penguin-crossing-sign-v1_24
+  - first:
+      213: -3467687538168615471
+    second: penguin-crossing-sign-v1_25
+  - first:
+      213: 2168154162203355388
+    second: penguin-crossing-sign-v1_26
+  - first:
+      213: 7508843081598167844
+    second: penguin-crossing-sign-v1_27
+  - first:
+      213: 4760766086494775657
+    second: penguin-crossing-sign-v1_28
+  - first:
+      213: 5174418045300610565
+    second: penguin-crossing-sign-v1_29
+  - first:
+      213: -7783841406970881039
+    second: penguin-crossing-sign-v1_30
+  - first:
+      213: -2831119790375551721
+    second: penguin-crossing-sign-v1_31
+  - first:
+      213: 5210197655498292391
+    second: penguin-crossing-sign-v1_32
+  - first:
+      213: -5263234222437559733
+    second: penguin-crossing-sign-v1_33
+  - first:
+      213: 6904880271163923064
+    second: penguin-crossing-sign-v1_34
+  - first:
+      213: 4433243072628255653
+    second: penguin-crossing-sign-v1_35
+  - first:
+      213: 1743693111929258282
+    second: penguin-crossing-sign-v1_36
+  - first:
+      213: 7098998912220700317
+    second: penguin-crossing-sign-v1_37
+  - first:
+      213: 1550681748919084720
+    second: penguin-crossing-sign-v1_38
+  - first:
+      213: 8329881742493937846
+    second: penguin-crossing-sign-v1_39
+  - first:
+      213: 164604893320375326
+    second: penguin-crossing-sign-v1_40
+  - first:
+      213: -8957824822114009874
+    second: penguin-crossing-sign-v1_41
+  - first:
+      213: -6809033786631172544
+    second: penguin-crossing-sign-v1_42
+  - first:
+      213: -1407518135002651357
+    second: penguin-crossing-sign-v1_43
+  - first:
+      213: 2182526022197034247
+    second: penguin-crossing-sign-v1_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_0
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1218
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe08274772ba0d00800000000000000
+      internalID: 939759697624829689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_1
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1186
+        width: 66
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab26f4d211924b40800000000000000
+      internalID: 5423056411375840169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_2
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1197
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3289274d54a4820800000000000000
+      internalID: 2903209688551662503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_3
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1166
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463429d01476b1620800000000000000
+      internalID: 2745901926910673764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_4
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1138
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f527c2c04cb8c650800000000000000
+      internalID: 6253455068935693810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 23
+        width: 1147
+        height: 1142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ced858b28aeeed0800000000000000
+      internalID: -2382782247954682858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_6
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1164
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa75a4c870d90790800000000000000
+      internalID: -7563284882078205200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_7
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1146
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4594503ac7f273bc0800000000000000
+      internalID: -3803519147933611692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1134
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29690e10d6297960800000000000000
+      internalID: 7600148521463408938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1142
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b1aeacb62ab1050800000000000000
+      internalID: 5772385931254963025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1135
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e083ee56815701640800000000000000
+      internalID: 5048663929932101646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1120
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1858a11e0d1ded6e0800000000000000
+      internalID: -1810779305096346239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1108
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba91d3f8fb28f1610800000000000000
+      internalID: 1594136552365955499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1105
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef160e4aa65b4a7d0800000000000000
+      internalID: -2907999989737168386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1004
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ae3ffd4240af7a0800000000000000
+      internalID: -6342752568775284115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1035
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc4182bec377c4d0800000000000000
+      internalID: -3114393285708133169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1014
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e403a61ab204f3500800000000000000
+      internalID: 378091449858273358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_17
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 940
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e48f11592454960800000000000000
+      internalID: 7585542355394514461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 941
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff838e2df18360820800000000000000
+      internalID: 2884054320710957311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 865
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e11f3baed361fc0800000000000000
+      internalID: -3524561580120269268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_20
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 832
+        width: 15
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efc036bd81306900800000000000000
+      internalID: 675594428822376421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_21
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 865
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90922253d99e9b50800000000000000
+      internalID: 6601883236666871962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 838
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f45a99e8882b3d0800000000000000
+      internalID: -3192339039807779072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 770
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8d703ee8888f5d0800000000000000
+      internalID: -3028520602130982688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 713
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2426366861ade0f20800000000000000
+      internalID: 3390887359735358018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_25
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 751
+        width: 80
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd296f7e8c40efc0800000000000000
+      internalID: -3467687538168615471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_26
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 664
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf86a6029b4d61e10800000000000000
+      internalID: 2168154162203355388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_27
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 656
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42beec8cff4c43860800000000000000
+      internalID: 7508843081598167844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 581
+        width: 7
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9696f343883a11240800000000000000
+      internalID: 4760766086494775657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 66
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50693850cc93fc740800000000000000
+      internalID: 5174418045300610565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_30
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 476
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb168d1b7d3af390800000000000000
+      internalID: -7783841406970881039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_31
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 573
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d3612fc87d5b8d0800000000000000
+      internalID: -2831119790375551721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_32
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 531
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac7c81b9275e4840800000000000000
+      internalID: 5210197655498292391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 31
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b421ee94c5c35f6b0800000000000000
+      internalID: -5263234222437559733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_34
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 468
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a1453e50013df50800000000000000
+      internalID: 6904880271163923064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_35
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 440
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abe7f2161b068d30800000000000000
+      internalID: 4433243072628255653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 386
+        width: 42
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21c6d595a7d23810800000000000000
+      internalID: 1743693111929258282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_37
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 367
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e9cc706e5b48260800000000000000
+      internalID: 7098998912220700317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_38
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 335
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6e004b5d0258510800000000000000
+      internalID: 1550681748919084720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_39
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 346
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0fc5aaf4fa99370800000000000000
+      internalID: 8329881742493937846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_40
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 326
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce6a2474bc84200800000000000000
+      internalID: 164604893320375326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_41
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 314
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecb7bde8c96fa380800000000000000
+      internalID: -8957824822114009874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_42
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 312
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e473cc8d37181a0800000000000000
+      internalID: -6809033786631172544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_43
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 31
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3252f3ca6bd777ce0800000000000000
+      internalID: -1407518135002651357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: penguin-crossing-sign-v1_44
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 47
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70db91a8ad3e94e10800000000000000
+      internalID: 2182526022197034247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      penguin-crossing-sign-v1_0: 939759697624829689
+      penguin-crossing-sign-v1_1: 5423056411375840169
+      penguin-crossing-sign-v1_10: 5048663929932101646
+      penguin-crossing-sign-v1_11: -1810779305096346239
+      penguin-crossing-sign-v1_12: 1594136552365955499
+      penguin-crossing-sign-v1_13: -2907999989737168386
+      penguin-crossing-sign-v1_14: -6342752568775284115
+      penguin-crossing-sign-v1_15: -3114393285708133169
+      penguin-crossing-sign-v1_16: 378091449858273358
+      penguin-crossing-sign-v1_17: 7585542355394514461
+      penguin-crossing-sign-v1_18: 2884054320710957311
+      penguin-crossing-sign-v1_19: -3524561580120269268
+      penguin-crossing-sign-v1_2: 2903209688551662503
+      penguin-crossing-sign-v1_20: 675594428822376421
+      penguin-crossing-sign-v1_21: 6601883236666871962
+      penguin-crossing-sign-v1_22: -3192339039807779072
+      penguin-crossing-sign-v1_23: -3028520602130982688
+      penguin-crossing-sign-v1_24: 3390887359735358018
+      penguin-crossing-sign-v1_25: -3467687538168615471
+      penguin-crossing-sign-v1_26: 2168154162203355388
+      penguin-crossing-sign-v1_27: 7508843081598167844
+      penguin-crossing-sign-v1_28: 4760766086494775657
+      penguin-crossing-sign-v1_29: 5174418045300610565
+      penguin-crossing-sign-v1_3: 2745901926910673764
+      penguin-crossing-sign-v1_30: -7783841406970881039
+      penguin-crossing-sign-v1_31: -2831119790375551721
+      penguin-crossing-sign-v1_32: 5210197655498292391
+      penguin-crossing-sign-v1_33: -5263234222437559733
+      penguin-crossing-sign-v1_34: 6904880271163923064
+      penguin-crossing-sign-v1_35: 4433243072628255653
+      penguin-crossing-sign-v1_36: 1743693111929258282
+      penguin-crossing-sign-v1_37: 7098998912220700317
+      penguin-crossing-sign-v1_38: 1550681748919084720
+      penguin-crossing-sign-v1_39: 8329881742493937846
+      penguin-crossing-sign-v1_4: 6253455068935693810
+      penguin-crossing-sign-v1_40: 164604893320375326
+      penguin-crossing-sign-v1_41: -8957824822114009874
+      penguin-crossing-sign-v1_42: -6809033786631172544
+      penguin-crossing-sign-v1_43: -1407518135002651357
+      penguin-crossing-sign-v1_44: 2182526022197034247
+      penguin-crossing-sign-v1_5: -2382782247954682858
+      penguin-crossing-sign-v1_6: -7563284882078205200
+      penguin-crossing-sign-v1_7: -3803519147933611692
+      penguin-crossing-sign-v1_8: 7600148521463408938
+      penguin-crossing-sign-v1_9: 5772385931254963025
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
