@@ -9,22 +9,20 @@ namespace PenguinLife.Sledding
         [SerializeField] private GameObject resultPanel;
         [SerializeField] private TMPro.TMP_Text resultTitle;
         [SerializeField] private TMPro.TMP_Text resultDetails;
-
         [SerializeField] private SleddingRaceManager race;
 
         private bool shown;
 
         private void Start()
         {
-            if (player == null || resultPanel == null
-                || resultTitle == null || resultDetails == null)
+            if (resultPanel != null)
+                resultPanel.SetActive(false);
+
+            if (player == null || resultPanel == null || resultTitle == null || resultDetails == null)
             {
                 Debug.LogError("Assign all SleddingResults references.");
                 enabled = false;
-                return;
             }
-
-            resultPanel.SetActive(false);
         }
 
         private void LateUpdate()
