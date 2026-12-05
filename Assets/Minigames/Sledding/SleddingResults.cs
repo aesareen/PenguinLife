@@ -9,7 +9,6 @@ namespace PenguinLife.Sledding
         [SerializeField] private GameObject resultPanel;
         [SerializeField] private TMPro.TMP_Text resultTitle;
         [SerializeField] private TMPro.TMP_Text resultDetails;
-        [SerializeField] private UnityEngine.UI.Button restartButton;
 
         [SerializeField] private SleddingRaceManager race;
 
@@ -18,8 +17,7 @@ namespace PenguinLife.Sledding
         private void Start()
         {
             if (player == null || resultPanel == null
-                || resultTitle == null || resultDetails == null
-                || restartButton == null)
+                || resultTitle == null || resultDetails == null)
             {
                 Debug.LogError("Assign all SleddingResults references.");
                 enabled = false;
@@ -27,7 +25,6 @@ namespace PenguinLife.Sledding
             }
 
             resultPanel.SetActive(false);
-            restartButton.onClick.AddListener(RestartRace);
         }
 
         private void LateUpdate()
@@ -53,13 +50,6 @@ namespace PenguinLife.Sledding
             resultPanel.SetActive(true);
         }
 
-        private void RestartRace()
-        {
-            SceneManager.LoadScene(
-                SceneManager.GetActiveScene().path
-            );
-        }
-
         public void ReturnToHub()
         {
             Time.timeScale = 1f;
@@ -72,13 +62,6 @@ namespace PenguinLife.Sledding
             {
                 SceneManager.LoadScene("Hub");
             }
-        }
-
-
-        private void OnDestroy()
-        {
-            if (restartButton != null)
-                restartButton.onClick.RemoveListener(RestartRace);
         }
     }
 }

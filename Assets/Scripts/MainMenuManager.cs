@@ -4,6 +4,14 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuManager : MonoBehaviour
 {
+    [SerializeField] private PenguinLife.SettingsMenu settings = new PenguinLife.SettingsMenu();
+
+    private void Update()
+    {
+        if (settings.IsOpen && UnityEngine.InputSystem.Keyboard.current?.escapeKey.wasPressedThisFrame == true)
+            settings.Back();
+    }
+
     public void PlayGame()
     {
         SceneManager.LoadScene("Hub");
@@ -11,7 +19,7 @@ public class MainMenuManager : MonoBehaviour
 
     public void OpenSettings()
     {
-        Debug.Log("Settings menu coming soon!");
+        settings.Open(null);
     }
 
     public void QuitGame()

@@ -9,7 +9,6 @@ using PenguinLife.Persistence;
 namespace PenguinLife.IceFishing
 {
     public enum GameState { Intro, Countdown, Playing, Results }
-    public enum Difficulty { Easy, Normal, Hard }
 
     /// <summary>
     /// Ice Fishing minigame manager. Drop this on an empty GameObject in an empty scene and press Play.
@@ -76,7 +75,6 @@ namespace PenguinLife.IceFishing
 
         bool showOptions;
         bool optionsFromPause;
-        const string DifficultyKey = "PL_IceFishing_Difficulty";
 
         // ======================================================================
         // Setup
@@ -91,7 +89,7 @@ namespace PenguinLife.IceFishing
             BuildFish();
             State = GameState.Intro;
             TimeRemaining = roundDuration;
-            difficulty = (Difficulty)Mathf.Clamp(PlayerPrefs.GetInt(DifficultyKey, (int)Difficulty.Normal), 0, 2);
+            difficulty = GameSettings.Current;
         }
 
         void SetupCamera()
@@ -847,8 +845,7 @@ namespace PenguinLife.IceFishing
                 if (ValueButton(bx + i * (bw + gap), p.y + 200, bw, bh, names[i], (int)difficulty == i))
                 {
                     difficulty = (Difficulty)i;
-                    PlayerPrefs.SetInt(DifficultyKey, i);
-                    PlayerPrefs.Save();
+                    GameSettings.Current = difficulty;
                 }
             }
             if (optionsFromPause)
@@ -865,17 +862,24 @@ namespace PenguinLife.IceFishing
 
         void DrawPauseMenu(float W, float H)
         {
-            // The team's PAUSED panel already has OPTIONS / MAIN MENU / RESUME drawn on it,
-            // so invisible buttons sit on top of those three rows.
             float ph = 640;
             float pw = WidthFor(Art.PausedMenu, ph);
             float px = W * 0.5f - pw * 0.5f, py = H * 0.5f - ph * 0.5f;
-            bool options, mainMenu, resume;
+            bool options, backToHub, resume;
             if (Art.Tex(Art.PausedMenu) != null)
             {
                 Img(px, py, ph, Art.PausedMenu);
                 options = HotSpot(px, py, pw, ph, 0.29f, 0.44f);
-                mainMenu = HotSpot(px, py, pw, ph, 0.47f, 0.63f);
+                // The old label is part of the panel texture. Cover just that row.
+                Rect hubRow = R(px + pw * 0.15f, py + ph * 0.463f, pw * 0.73f, ph * 0.175f);
+                Texture2D hubButton = Art.Tex("back-to-hub");
+                if (hubButton != null)
+                {
+                    GUI.DrawTexture(hubRow, hubButton, ScaleMode.StretchToFill);
+                    backToHub = HotSpot(hubRow);
+                }
+                else
+                    backToHub = GUI.Button(hubRow, "Back to Hub", buttonStyle);
                 resume = HotSpot(px, py, pw, ph, 0.66f, 0.83f);
             }
             else
@@ -883,17 +887,29 @@ namespace PenguinLife.IceFishing
                 GUI.Box(R(px, py, pw, ph), GUIContent.none, panelStyle);
                 GUI.Label(R(px, py + 30, pw, 80), "PAUSED", titleStyle);
                 options = GUI.Button(R(px + 60, py + 170, pw - 120, 90), "Options", buttonStyle);
-                mainMenu = GUI.Button(R(px + 60, py + 290, pw - 120, 90), "Main Menu", buttonStyle);
+                backToHub = GUI.Button(R(px + 60, py + 290, pw - 120, 90), "Back to Hub", buttonStyle);
                 resume = GUI.Button(R(px + 60, py + 410, pw - 120, 90), "Resume", buttonStyle);
             }
             if (options) { showOptions = true; optionsFromPause = true; }
-            if (mainMenu) GoToMainMenu();
+            if (backToHub) ReturnToHub();
             if (resume) SetPaused(false);
+        }
+
+        void ReturnToHub()
+        {
+            SetPaused(false);
+            if (GameManager.Instance != null) GameManager.Instance.LoadHub();
+            else SceneManager.LoadScene("Hub");
         }
 
         bool HotSpot(float px, float py, float pw, float ph, float top01, float bottom01)
         {
             Rect r = R(px + pw * 0.15f, py + ph * top01, pw * 0.73f, ph * (bottom01 - top01));
+            return HotSpot(r);
+        }
+
+        bool HotSpot(Rect r)
+        {
             if (r.Contains(Event.current.mousePosition))
             {
                 GUI.color = new Color(1f, 1f, 1f, 0.18f);

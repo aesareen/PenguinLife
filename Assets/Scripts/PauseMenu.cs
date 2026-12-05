@@ -10,7 +10,7 @@ public class PauseMenu : MonoBehaviour
     [Header("UI Elements")]
     [SerializeField] private GameObject pauseButton;
     [SerializeField] private GameObject pausePanel;
-    [SerializeField] private GameObject settingsPanel;
+    [SerializeField] private PenguinLife.SettingsMenu settings = new PenguinLife.SettingsMenu();
 
     [Header("Scenes")]
     [SerializeField] private string mainMenuScene = "MainMenu";
@@ -33,8 +33,8 @@ public class PauseMenu : MonoBehaviour
 
         if (escapePressed)
         {
-            if (settingsPanel != null && settingsPanel.activeSelf)
-                CloseSettings();
+            if (settings.IsOpen)
+                settings.Back();
             else if (IsPaused)
                 ResumeGame();
             else
@@ -44,44 +44,29 @@ public class PauseMenu : MonoBehaviour
 
     public void PauseGame()
     {
+        settings.Hide();
         IsPaused = true;
         Time.timeScale = 0f;
-
         pauseButton.SetActive(false);
         pausePanel.SetActive(true);
-
-        if (settingsPanel != null)
-            settingsPanel.SetActive(false);
     }
 
     public void ResumeGame()
     {
+        settings.Hide();
         IsPaused = false;
         Time.timeScale = 1f;
-
         pauseButton.SetActive(true);
         pausePanel.SetActive(false);
-
-        if (settingsPanel != null)
-            settingsPanel.SetActive(false);
     }
 
     public void OpenSettings()
     {
-        if (settingsPanel == null)
-            return;
-
+        settings.Open(() => pausePanel.SetActive(true));
         pausePanel.SetActive(false);
-        settingsPanel.SetActive(true);
     }
 
-    public void CloseSettings()
-    {
-        if (settingsPanel != null)
-            settingsPanel.SetActive(false);
-
-        pausePanel.SetActive(true);
-    }
+    public void CloseSettings() => settings.Hide();
 
     public void ReturnToMainMenu()
     {

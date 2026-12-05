@@ -148,6 +148,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2bffc2d1b3f2b46dbbbc4cdb992c53a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuManager
+  settings:
+    frame: {fileID: 6953271624625211329, guid: b1ff021a27da64acdb1dd09b7169cda0, type: 3}
+    buttonShape: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    font: {fileID: 11400000, guid: 9b120844615580c4dbbeacd22f994795, type: 2}
 --- !u!4 &203272068
 Transform:
   m_ObjectHideFlags: 0

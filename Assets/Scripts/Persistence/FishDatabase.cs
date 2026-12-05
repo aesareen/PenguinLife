@@ -26,13 +26,22 @@ namespace PenguinLife.Persistence
         [Column("completed_utc")] public string CompletedUtc { get; set; }
     }
 
+    public static class UpgradeRules
+    {
+        public const int MaxLevel = 3;
+        public static int EffectiveLevel(int level) => Math.Max(0, Math.Min(MaxLevel, level));
+        public static float SledSpeed(int level) => 1f + 0.05f * EffectiveLevel(level);
+        public static float BaitStrength(int level) => 1.5f + 0.25f * EffectiveLevel(level);
+        public static float MissCooldown(int level) => 1.5f - 0.25f * EffectiveLevel(level);
+    }
+
     // Pure storage code: no scene objects or Unity lifecycle dependencies.
     public sealed class FishDatabase
     {
         public string DatabasePath { get; }
 
         public FishDatabase(string databasePath, int startingFish = 150,
-            int legacyFish = 0, int sledLevel = 0, int baitLevel = 0)
+            int legacyFish = 0, int sledLevel = 0, int baitLevel = 0, int legacyBait = 0)
         {
             if (string.IsNullOrWhiteSpace(databasePath))
                 throw new ArgumentException("A database path is required.", nameof(databasePath));
@@ -44,7 +53,7 @@ namespace PenguinLife.Persistence
             using (var db = Open())
             {
                 int version = db.ExecuteScalar<int>("PRAGMA user_version");
-                if (version > 1)
+                if (version > 2)
                     throw new InvalidOperationException("This save was created by a newer version of PenguinLife.");
                 db.RunInTransaction(() =>
                 {
@@ -60,7 +69,14 @@ namespace PenguinLife.Persistence
                             BaitLevel = baitLevel
                         });
                     }
-                    db.Execute("PRAGMA user_version = 1");
+                    // Import the old fishing level once. A later reset must stay reset.
+                    if (version < 2)
+                    {
+                        var wallet = ReadWallet(db);
+                        wallet.BaitLevel = Math.Max(wallet.BaitLevel, UpgradeRules.EffectiveLevel(legacyBait));
+                        db.Update(wallet);
+                        db.Execute("PRAGMA user_version = 2");
+                    }
                 });
             }
         }
@@ -175,6 +191,8 @@ namespace PenguinLife.Persistence
                 {
                     var wallet = ReadWallet(db);
                     if (wallet.Balance < cost) return;
+                    if (upgrade == "sled" && wallet.SledLevel >= UpgradeRules.MaxLevel) return;
+                    if (upgrade == "bait" && wallet.BaitLevel >= UpgradeRules.MaxLevel) return;
                     wallet.Balance -= cost;
                     if (upgrade == "sled") wallet.SledLevel = checked(wallet.SledLevel + 1);
                     if (upgrade == "bait") wallet.BaitLevel = checked(wallet.BaitLevel + 1);
@@ -182,6 +200,12 @@ namespace PenguinLife.Persistence
                     purchased = true;
                 });
             return purchased;
+        }
+
+        public void ResetUpgrades()
+        {
+            using (var db = Open())
+                db.Execute("UPDATE fish_wallet SET sled_level = 0, bait_level = 0 WHERE Id = 1");
         }
 
         public long GetTotalFishEarned(string minigame = null)

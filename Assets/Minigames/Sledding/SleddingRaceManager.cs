@@ -31,6 +31,15 @@ namespace PenguinLife.Sledding
 
         public IReadOnlyList<RacerProgress> FinishOrder => finishOrder;
 
+        private void Start()
+        {
+            player.ApplySledUpgrade(FishSaveSystem.GetWallet().SledLevel);
+            var difficulty = GameSettings.Current;
+            foreach (var racer in racers)
+                if (racer != player)
+                    racer.SetOpponentDifficulty(difficulty);
+        }
+
         private void Update()
         {
             float deltaTime = Time.deltaTime;
