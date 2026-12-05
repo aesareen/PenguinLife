@@ -6,7 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/MainMenu.unity
+    guid: aeae36ddfa52a45caab25def05f8a102
+  - enabled: 1
+    path: Assets/Scenes/Hub.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Minigames/Fishing/IceFishing/IceFishing.unity
+    guid: 5b7d5b19254d446cea3a369d1a178991
+  - enabled: 1
+    path: Assets/Minigames/Sledding/SledingAITest.unity
+    guid: 64cb4d14cfbf89e469027f80b881442d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

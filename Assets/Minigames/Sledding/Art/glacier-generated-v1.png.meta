@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: c1f39c8dd2c12064ca3dd0b76ba47634
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2628003886093174443
+    second: glacier-generated-v1_0
+  - first:
+      213: -7049208943732036756
+    second: glacier-generated-v1_1
+  - first:
+      213: 7174851115124654652
+    second: glacier-generated-v1_2
+  - first:
+      213: -2371071485424807689
+    second: glacier-generated-v1_3
+  - first:
+      213: -8823501901698845035
+    second: glacier-generated-v1_4
+  - first:
+      213: -8548953930698332836
+    second: glacier-generated-v1_5
+  - first:
+      213: -8496828319872671414
+    second: glacier-generated-v1_6
+  - first:
+      213: -3215326218490907865
+    second: glacier-generated-v1_7
+  - first:
+      213: -6726058247418309726
+    second: glacier-generated-v1_8
+  - first:
+      213: 875526514453203959
+    second: glacier-generated-v1_9
+  - first:
+      213: -5510971287534402429
+    second: glacier-generated-v1_10
+  - first:
+      213: 8705838484186746230
+    second: glacier-generated-v1_11
+  - first:
+      213: 2633537318597061568
+    second: glacier-generated-v1_12
+  - first:
+      213: 1703835059746865109
+    second: glacier-generated-v1_13
+  - first:
+      213: -6072624062696114104
+    second: glacier-generated-v1_14
+  - first:
+      213: -3390913737116419908
+    second: glacier-generated-v1_15
+  - first:
+      213: 6256981242249985130
+    second: glacier-generated-v1_16
+  - first:
+      213: -3871535511038751781
+    second: glacier-generated-v1_17
+  - first:
+      213: 5838355256375236003
+    second: glacier-generated-v1_18
+  - first:
+      213: -7514306913409875608
+    second: glacier-generated-v1_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1024
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: glacier-generated-v1_0
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1177
+        width: 134
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559f11da364778bd0800000000000000
+      internalID: -2628003886093174443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_1
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1197
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b685160dd2c2e90800000000000000
+      internalID: -7049208943732036756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_2
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1162
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3202514311329360800000000000000
+      internalID: 7174851115124654652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_3
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 1014
+        height: 1158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f05236eb03481fd0800000000000000
+      internalID: -2371071485424807689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_4
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1129
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596b142f4cf9c8580800000000000000
+      internalID: -8823501901698845035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_5
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1122
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55eb8fb1b30c5980800000000000000
+      internalID: -8548953930698332836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_6
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1104
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41a28449a3351a80800000000000000
+      internalID: -8496828319872671414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 698
+        width: 108
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72379ddf6ddd063d0800000000000000
+      internalID: -3215326218490907865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_8
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 580
+        width: 54
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a39b0009ad38a2a0800000000000000
+      internalID: -6726058247418309726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_9
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 577
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb4b65e9be762c00800000000000000
+      internalID: 875526514453203959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_10
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 580
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3848227ffc81583b0800000000000000
+      internalID: -5510971287534402429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_11
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 560
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d40e1d9f951d870800000000000000
+      internalID: 8705838484186746230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 435
+        width: 62
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb66b9fc343c8420800000000000000
+      internalID: 2633537318597061568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 459
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df7114a5fc35a710800000000000000
+      internalID: 1703835059746865109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 411
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8483280d694b9bba0800000000000000
+      internalID: -6072624062696114104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 485
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8fe230ced01f0d0800000000000000
+      internalID: -3390913737116419908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_16
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 393
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cb796f94345d650800000000000000
+      internalID: 6256981242249985130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 146
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb893907fa854ac0800000000000000
+      internalID: -3871535511038751781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_18
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 116
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5d7c83c21060150800000000000000
+      internalID: 5838355256375236003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: glacier-generated-v1_19
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 21
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86141fcbca1d7b790800000000000000
+      internalID: -7514306913409875608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      glacier-generated-v1_0: -2628003886093174443
+      glacier-generated-v1_1: -7049208943732036756
+      glacier-generated-v1_10: -5510971287534402429
+      glacier-generated-v1_11: 8705838484186746230
+      glacier-generated-v1_12: 2633537318597061568
+      glacier-generated-v1_13: 1703835059746865109
+      glacier-generated-v1_14: -6072624062696114104
+      glacier-generated-v1_15: -3390913737116419908
+      glacier-generated-v1_16: 6256981242249985130
+      glacier-generated-v1_17: -3871535511038751781
+      glacier-generated-v1_18: 5838355256375236003
+      glacier-generated-v1_19: -7514306913409875608
+      glacier-generated-v1_2: 7174851115124654652
+      glacier-generated-v1_3: -2371071485424807689
+      glacier-generated-v1_4: -8823501901698845035
+      glacier-generated-v1_5: -8548953930698332836
+      glacier-generated-v1_6: -8496828319872671414
+      glacier-generated-v1_7: -3215326218490907865
+      glacier-generated-v1_8: -6726058247418309726
+      glacier-generated-v1_9: 875526514453203959
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

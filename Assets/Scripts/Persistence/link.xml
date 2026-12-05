@@ -1,0 +1,6 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="PenguinLife.Persistence.FishWallet" preserve="all" />
+    <type fullname="PenguinLife.Persistence.MinigameReward" preserve="all" />
+  </assembly>
+</linker>

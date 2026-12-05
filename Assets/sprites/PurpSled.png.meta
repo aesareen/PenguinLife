@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: 88f624987fcca44098a0183b6e3d5b7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9193252139390002093
+    second: PurpSled_0
+  - first:
+      213: 5826383148738245918
+    second: PurpSled_1
+  - first:
+      213: 1114898588951772315
+    second: PurpSled_2
+  - first:
+      213: -5903234580635022472
+    second: PurpSled_3
+  - first:
+      213: 4897963299737429163
+    second: PurpSled_4
+  - first:
+      213: -9118522757610932247
+    second: PurpSled_5
+  - first:
+      213: 8582274216259769096
+    second: PurpSled_6
+  - first:
+      213: -2963031481355783089
+    second: PurpSled_7
+  - first:
+      213: 6699929976073290870
+    second: PurpSled_8
+  - first:
+      213: 4402026960098378717
+    second: PurpSled_9
+  - first:
+      213: -8033308216180735181
+    second: PurpSled_10
+  - first:
+      213: 8146113376054403414
+    second: PurpSled_11
+  - first:
+      213: 4565433416403921638
+    second: PurpSled_12
+  - first:
+      213: 7207318500529507122
+    second: PurpSled_13
+  - first:
+      213: -7201852927091350238
+    second: PurpSled_14
+  - first:
+      213: -3853255827401384213
+    second: PurpSled_15
+  - first:
+      213: -8108182710830047577
+    second: PurpSled_16
+  - first:
+      213: -3835179562138854373
+    second: PurpSled_17
+  - first:
+      213: -3950491827414996475
+    second: PurpSled_18
+  - first:
+      213: 8825113174848849851
+    second: PurpSled_19
+  - first:
+      213: 1315234564931692470
+    second: PurpSled_20
+  - first:
+      213: 9196366858818855918
+    second: PurpSled_21
+  - first:
+      213: -7056282928510421604
+    second: PurpSled_22
+  - first:
+      213: 2315306665996376690
+    second: PurpSled_23
+  - first:
+      213: -3412802826260641322
+    second: PurpSled_24
+  - first:
+      213: -5244698380524928834
+    second: PurpSled_25
+  - first:
+      213: 6114961236621001809
+    second: PurpSled_26
+  - first:
+      213: 6761238631845220125
+    second: PurpSled_27
+  - first:
+      213: 3860376456674072461
+    second: PurpSled_28
+  - first:
+      213: -6711847075244868413
+    second: PurpSled_29
+  - first:
+      213: 6300514849840885144
+    second: PurpSled_30
+  - first:
+      213: 4551895110897451665
+    second: PurpSled_31
+  - first:
+      213: -777645777441257717
+    second: PurpSled_32
+  - first:
+      213: -9177910326425326057
+    second: PurpSled_33
+  - first:
+      213: -2328397083643955196
+    second: PurpSled_34
+  - first:
+      213: -5862869598762438224
+    second: PurpSled_35
+  - first:
+      213: 4623996568543097328
+    second: PurpSled_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PurpSled_0
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 870
+        width: 81
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3e0f2ec1ef49f70800000000000000
+      internalID: 9193252139390002093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_1
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 879
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e157dd1ba987bd050800000000000000
+      internalID: 5826383148738245918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_2
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 897
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cfd031c5ae87f00800000000000000
+      internalID: 1114898588951772315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_3
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 885
+        width: 126
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b8273fc6f731ea0800000000000000
+      internalID: -5903234580635022472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_4
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 903
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4efbbabaf09f340800000000000000
+      internalID: 4897963299737429163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_5
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 871
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7f84c2ddf747180800000000000000
+      internalID: -9118522757610932247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1509
+        height: 888
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8035829cdec5a1770800000000000000
+      internalID: 8582274216259769096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 881
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f443d77019231e6d0800000000000000
+      internalID: -2963031481355783089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_8
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 866
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67407d3c0deeafc50800000000000000
+      internalID: 6699929976073290870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_9
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 882
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd34b508234271d30800000000000000
+      internalID: 4402026960098378717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_10
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 854
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333025b5db4f38090800000000000000
+      internalID: -8033308216180735181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_11
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 867
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651e7cf94fecc0170800000000000000
+      internalID: 8146113376054403414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_12
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 863
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea2476e08dab5f30800000000000000
+      internalID: 4565433416403921638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_13
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 849
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b892f7df9850460800000000000000
+      internalID: 7207318500529507122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 831
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225ec1c7be0ed0c90800000000000000
+      internalID: -7201852927091350238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_15
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 832
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee590b8d3c768ac0800000000000000
+      internalID: -3853255827401384213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_16
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 830
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aed20398c2f97f80800000000000000
+      internalID: -8108182710830047577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_17
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 803
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c10e40284b6cac0800000000000000
+      internalID: -3835179562138854373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_18
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 276
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a68d21d980d29c0800000000000000
+      internalID: -3950491827414996475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_19
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 285
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb74c71dca9197a70800000000000000
+      internalID: 8825113174848849851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_20
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 272
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7a11f4ed6a04210800000000000000
+      internalID: 1315234564931692470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_21
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 119
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3a2140fee00af70800000000000000
+      internalID: 9196366858818855918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_22
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 100
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95bb73ff0c031e90800000000000000
+      internalID: -7056282928510421604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 81
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27adecc452f912020800000000000000
+      internalID: 2315306665996376690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_24
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 77
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9094c49e943a0d0800000000000000
+      internalID: -3412802826260641322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_25
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 65
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0ceba4c961737b0800000000000000
+      internalID: -5244698380524928834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_26
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 67
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1540414a8d4bcd450800000000000000
+      internalID: 6114961236621001809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_27
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 71
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f48cc86beb4dd50800000000000000
+      internalID: 6761238631845220125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_28
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 65
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87d6572fefc29530800000000000000
+      internalID: 3860376456674072461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_29
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 49
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccf84d55aabad2a0800000000000000
+      internalID: -6711847075244868413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_30
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 51
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89de6d6dfdcef6750800000000000000
+      internalID: 6300514849840885144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_31
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19241e38c749b2f30800000000000000
+      internalID: 4551895110897451665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_32
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 15
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07088a194f3535f0800000000000000
+      internalID: -777645777441257717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_33
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 23
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e670d4f2381a080800000000000000
+      internalID: -9177910326425326057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_34
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408b855503fdfafd0800000000000000
+      internalID: -2328397083643955196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_35
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 17
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1f359a927e2aea0800000000000000
+      internalID: -5862869598762438224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PurpSled_36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 18
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1f2ae416cbb2040800000000000000
+      internalID: 4623996568543097328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PurpSled_0: 9193252139390002093
+      PurpSled_1: 5826383148738245918
+      PurpSled_10: -8033308216180735181
+      PurpSled_11: 8146113376054403414
+      PurpSled_12: 4565433416403921638
+      PurpSled_13: 7207318500529507122
+      PurpSled_14: -7201852927091350238
+      PurpSled_15: -3853255827401384213
+      PurpSled_16: -8108182710830047577
+      PurpSled_17: -3835179562138854373
+      PurpSled_18: -3950491827414996475
+      PurpSled_19: 8825113174848849851
+      PurpSled_2: 1114898588951772315
+      PurpSled_20: 1315234564931692470
+      PurpSled_21: 9196366858818855918
+      PurpSled_22: -7056282928510421604
+      PurpSled_23: 2315306665996376690
+      PurpSled_24: -3412802826260641322
+      PurpSled_25: -5244698380524928834
+      PurpSled_26: 6114961236621001809
+      PurpSled_27: 6761238631845220125
+      PurpSled_28: 3860376456674072461
+      PurpSled_29: -6711847075244868413
+      PurpSled_3: -5903234580635022472
+      PurpSled_30: 6300514849840885144
+      PurpSled_31: 4551895110897451665
+      PurpSled_32: -777645777441257717
+      PurpSled_33: -9177910326425326057
+      PurpSled_34: -2328397083643955196
+      PurpSled_35: -5862869598762438224
+      PurpSled_36: 4623996568543097328
+      PurpSled_4: 4897963299737429163
+      PurpSled_5: -9118522757610932247
+      PurpSled_6: 8582274216259769096
+      PurpSled_7: -2963031481355783089
+      PurpSled_8: 6699929976073290870
+      PurpSled_9: 4402026960098378717
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

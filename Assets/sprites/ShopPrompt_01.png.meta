@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: afad4d3de9b8d4a748da135d233f315b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4388767457424525262
+    second: Pixel Art E Shop Badge-1_0
+  - first:
+      213: -4961582208236249393
+    second: Pixel Art E Shop Badge-1_1
+  - first:
+      213: -8100681675507701719
+    second: Pixel Art E Shop Badge-1_2
+  - first:
+      213: 9027830296292162435
+    second: Pixel Art E Shop Badge-1_3
+  - first:
+      213: -938742536528285342
+    second: Pixel Art E Shop Badge-1_4
+  - first:
+      213: 7031616372326428896
+    second: Pixel Art E Shop Badge-1_5
+  - first:
+      213: 6064316639344098242
+    second: Pixel Art E Shop Badge-1_6
+  - first:
+      213: -8816796159382461556
+    second: Pixel Art E Shop Badge-1_7
+  - first:
+      213: -354611591851850866
+    second: Pixel Art E Shop Badge-1_8
+  - first:
+      213: -60443833943890755
+    second: Pixel Art E Shop Badge-1_9
+  - first:
+      213: -2679004304306555644
+    second: Pixel Art E Shop Badge-1_10
+  - first:
+      213: -6028155027004892536
+    second: Pixel Art E Shop Badge-1_11
+  - first:
+      213: 1156657377064746547
+    second: Pixel Art E Shop Badge-1_12
+  - first:
+      213: 6089648422683504315
+    second: Pixel Art E Shop Badge-1_13
+  - first:
+      213: -882278158753226351
+    second: Pixel Art E Shop Badge-1_14
+  - first:
+      213: 7632063019281738111
+    second: Pixel Art E Shop Badge-1_15
+  - first:
+      213: -2495243618106066074
+    second: Pixel Art E Shop Badge-1_16
+  - first:
+      213: 6671250121884897342
+    second: Pixel Art E Shop Badge-1_17
+  - first:
+      213: -880701095938163197
+    second: Pixel Art E Shop Badge-1_18
+  - first:
+      213: 709376629664403894
+    second: Pixel Art E Shop Badge-1_19
+  - first:
+      213: 182092285787268805
+    second: Pixel Art E Shop Badge-1_20
+  - first:
+      213: -9195312585037374800
+    second: Pixel Art E Shop Badge-1_21
+  - first:
+      213: -7505325058002055479
+    second: Pixel Art E Shop Badge-1_22
+  - first:
+      213: 7177396952234084481
+    second: Pixel Art E Shop Badge-1_23
+  - first:
+      213: -4006019194364756030
+    second: Pixel Art E Shop Badge-1_24
+  - first:
+      213: 5257150036262256892
+    second: Pixel Art E Shop Badge-1_25
+  - first:
+      213: 5251938204319166550
+    second: Pixel Art E Shop Badge-1_26
+  - first:
+      213: -3775503489179255414
+    second: Pixel Art E Shop Badge-1_27
+  - first:
+      213: 4708264217466896779
+    second: Pixel Art E Shop Badge-1_28
+  - first:
+      213: 7304399249823012322
+    second: Pixel Art E Shop Badge-1_29
+  - first:
+      213: -7086409700779217738
+    second: Pixel Art E Shop Badge-1_30
+  - first:
+      213: 8785233932524827915
+    second: Pixel Art E Shop Badge-1_31
+  - first:
+      213: -8351406420485304929
+    second: Pixel Art E Shop Badge-1_32
+  - first:
+      213: 3890332004507585313
+    second: Pixel Art E Shop Badge-1_33
+  - first:
+      213: -8175194605348204185
+    second: Pixel Art E Shop Badge-1_34
+  - first:
+      213: -4038565682366820325
+    second: Pixel Art E Shop Badge-1_35
+  - first:
+      213: 2332123388755879057
+    second: Pixel Art E Shop Badge-1_36
+  - first:
+      213: -9118597457383953988
+    second: Pixel Art E Shop Badge-1_37
+  - first:
+      213: -5151275857220758521
+    second: Pixel Art E Shop Badge-1_38
+  - first:
+      213: -1814589944664599499
+    second: Pixel Art E Shop Badge-1_39
+  - first:
+      213: -3927408704261046807
+    second: Pixel Art E Shop Badge-1_40
+  - first:
+      213: 8482992350400011718
+    second: Pixel Art E Shop Badge-1_41
+  - first:
+      213: -7671037854574822740
+    second: Pixel Art E Shop Badge-1_42
+  - first:
+      213: 5560073546355713679
+    second: Pixel Art E Shop Badge-1_43
+  - first:
+      213: 9805375252654247
+    second: Pixel Art E Shop Badge-1_44
+  - first:
+      213: -6169597833027706264
+    second: Pixel Art E Shop Badge-1_45
+  - first:
+      213: 7612055171142114315
+    second: Pixel Art E Shop Badge-1_46
+  - first:
+      213: 8806849929654248267
+    second: Pixel Art E Shop Badge-1_47
+  - first:
+      213: -2695054732599418466
+    second: Pixel Art E Shop Badge-1_48
+  - first:
+      213: 8236725161226214811
+    second: Pixel Art E Shop Badge-1_49
+  - first:
+      213: 314512123830667713
+    second: Pixel Art E Shop Badge-1_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_0
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 921
+        width: 105
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238ba6a0047f713c0800000000000000
+      internalID: -4388767457424525262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_1
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 957
+        width: 79
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce1e2ae44be42bb0800000000000000
+      internalID: -4961582208236249393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_2
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 991
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928e8d47fe8949f80800000000000000
+      internalID: -8100681675507701719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_3
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 945
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bf00fa2db494d70800000000000000
+      internalID: 9027830296292162435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_4
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 961
+        width: 51
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261beaef2aae8f2f0800000000000000
+      internalID: -938742536528285342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_5
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 993
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e07655e5d1559160800000000000000
+      internalID: 7031616372326428896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_6
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 997
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb78957ad7c82450800000000000000
+      internalID: 6064316639344098242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_7
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 994
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83eafe3b9274a580800000000000000
+      internalID: -8816796159382461556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_8
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1007
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e834f62d2aa241bf0800000000000000
+      internalID: -354611591851850866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_9
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 977
+        width: 113
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db469ec37a2492ff0800000000000000
+      internalID: -60443833943890755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_10
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 985
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405b01a77c342dad0800000000000000
+      internalID: -2679004304306555644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_11
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 975
+        width: 39
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a536401f0b75ca0800000000000000
+      internalID: -6028155027004892536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_12
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 921
+        width: 101
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e77c691c54d0010800000000000000
+      internalID: 1156657377064746547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_13
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 973
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe6111e9f6c28450800000000000000
+      internalID: 6089648422683504315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_14
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 977
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191ad6a60b481c3f0800000000000000
+      internalID: -882278158753226351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_15
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 941
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79eeaf21e88ae960800000000000000
+      internalID: 7632063019281738111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_16
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 983
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b3ab2562d1f5dd0800000000000000
+      internalID: -2495243618106066074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_17
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 906
+        width: 43
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e301bbad3aa059c50800000000000000
+      internalID: 6671250121884897342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_18
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 957
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30efe47f40f17c3f0800000000000000
+      internalID: -880701095938163197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_19
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 960
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b15c17494638d900800000000000000
+      internalID: 709376629664403894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_20
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 923
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c660ba18fbe68200800000000000000
+      internalID: 182092285787268805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_21
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 944
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba1b2a3cefa36080800000000000000
+      internalID: -9195312585037374800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_22
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 937
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce03f9ef9ab7d790800000000000000
+      internalID: -7505325058002055479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_23
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 941
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18842e5208c3b9360800000000000000
+      internalID: 7177396952234084481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_24
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 926
+        width: 51
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cffd7c74c2c768c0800000000000000
+      internalID: -4006019194364756030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_25
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 909
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0085aba1625f840800000000000000
+      internalID: 5257150036262256892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_26
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 18
+        width: 1241
+        height: 911
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6503fba88f1a2e840800000000000000
+      internalID: 5251938204319166550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_27
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 926
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8df83f7497ba9bc0800000000000000
+      internalID: -3775503489179255414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_28
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 898
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b810cce3c5d175140800000000000000
+      internalID: 4708264217466896779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_29
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 927
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e59457da607e5560800000000000000
+      internalID: 7304399249823012322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_30
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 893
+        width: 87
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc2c2c2ce308ad90800000000000000
+      internalID: -7086409700779217738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_31
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 911
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05b9d827bb6be970800000000000000
+      internalID: 8785233932524827915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_32
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 911
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d8e04bb18d91c80800000000000000
+      internalID: -8351406420485304929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_33
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 897
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b0203a85c3df530800000000000000
+      internalID: 3890332004507585313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_34
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 911
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761d78a02dfdb8e80800000000000000
+      internalID: -8175194605348204185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_35
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 902
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10517cb8e124f7c0800000000000000
+      internalID: -4038565682366820325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_36
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 701
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194ac2faddd5d5020800000000000000
+      internalID: 2332123388755879057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_37
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 707
+        width: 223
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb969d6cceb347180800000000000000
+      internalID: -9118597457383953988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_38
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 695
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7049f4686edf288b0800000000000000
+      internalID: -5151275857220758521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_39
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 791
+        width: 13
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53455473f0841d6e0800000000000000
+      internalID: -1814589944664599499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_40
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 745
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed3ebe779a0f79c0800000000000000
+      internalID: -3927408704261046807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_41
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 495
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdd2fd0994a9b570800000000000000
+      internalID: 8482992350400011718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_42
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 471
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa3e73d6bffa8590800000000000000
+      internalID: -7671037854574822740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_43
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 466
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86249f8e69592d40800000000000000
+      internalID: 5560073546355713679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_44
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 389
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8e2d4dfe5d22000800000000000000
+      internalID: 9805375252654247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_45
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 354
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8622d53757f216aa0800000000000000
+      internalID: -6169597833027706264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_46
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 103
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cd99609d373a960800000000000000
+      internalID: 7612055171142114315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_47
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 81
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43273fa957383a70800000000000000
+      internalID: 8806849929654248267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_48
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 63
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e912d2deffd399ad0800000000000000
+      internalID: -2695054732599418466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_49
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d1963e4e9be4270800000000000000
+      internalID: 8236725161226214811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Art E Shop Badge-1_50
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 47
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c90b7a3c1f5d5400800000000000000
+      internalID: 314512123830667713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Art E Shop Badge-1_0: -4388767457424525262
+      Pixel Art E Shop Badge-1_1: -4961582208236249393
+      Pixel Art E Shop Badge-1_10: -2679004304306555644
+      Pixel Art E Shop Badge-1_11: -6028155027004892536
+      Pixel Art E Shop Badge-1_12: 1156657377064746547
+      Pixel Art E Shop Badge-1_13: 6089648422683504315
+      Pixel Art E Shop Badge-1_14: -882278158753226351
+      Pixel Art E Shop Badge-1_15: 7632063019281738111
+      Pixel Art E Shop Badge-1_16: -2495243618106066074
+      Pixel Art E Shop Badge-1_17: 6671250121884897342
+      Pixel Art E Shop Badge-1_18: -880701095938163197
+      Pixel Art E Shop Badge-1_19: 709376629664403894
+      Pixel Art E Shop Badge-1_2: -8100681675507701719
+      Pixel Art E Shop Badge-1_20: 182092285787268805
+      Pixel Art E Shop Badge-1_21: -9195312585037374800
+      Pixel Art E Shop Badge-1_22: -7505325058002055479
+      Pixel Art E Shop Badge-1_23: 7177396952234084481
+      Pixel Art E Shop Badge-1_24: -4006019194364756030
+      Pixel Art E Shop Badge-1_25: 5257150036262256892
+      Pixel Art E Shop Badge-1_26: 5251938204319166550
+      Pixel Art E Shop Badge-1_27: -3775503489179255414
+      Pixel Art E Shop Badge-1_28: 4708264217466896779
+      Pixel Art E Shop Badge-1_29: 7304399249823012322
+      Pixel Art E Shop Badge-1_3: 9027830296292162435
+      Pixel Art E Shop Badge-1_30: -7086409700779217738
+      Pixel Art E Shop Badge-1_31: 8785233932524827915
+      Pixel Art E Shop Badge-1_32: -8351406420485304929
+      Pixel Art E Shop Badge-1_33: 3890332004507585313
+      Pixel Art E Shop Badge-1_34: -8175194605348204185
+      Pixel Art E Shop Badge-1_35: -4038565682366820325
+      Pixel Art E Shop Badge-1_36: 2332123388755879057
+      Pixel Art E Shop Badge-1_37: -9118597457383953988
+      Pixel Art E Shop Badge-1_38: -5151275857220758521
+      Pixel Art E Shop Badge-1_39: -1814589944664599499
+      Pixel Art E Shop Badge-1_4: -938742536528285342
+      Pixel Art E Shop Badge-1_40: -3927408704261046807
+      Pixel Art E Shop Badge-1_41: 8482992350400011718
+      Pixel Art E Shop Badge-1_42: -7671037854574822740
+      Pixel Art E Shop Badge-1_43: 5560073546355713679
+      Pixel Art E Shop Badge-1_44: 9805375252654247
+      Pixel Art E Shop Badge-1_45: -6169597833027706264
+      Pixel Art E Shop Badge-1_46: 7612055171142114315
+      Pixel Art E Shop Badge-1_47: 8806849929654248267
+      Pixel Art E Shop Badge-1_48: -2695054732599418466
+      Pixel Art E Shop Badge-1_49: 8236725161226214811
+      Pixel Art E Shop Badge-1_5: 7031616372326428896
+      Pixel Art E Shop Badge-1_50: 314512123830667713
+      Pixel Art E Shop Badge-1_6: 6064316639344098242
+      Pixel Art E Shop Badge-1_7: -8816796159382461556
+      Pixel Art E Shop Badge-1_8: -354611591851850866
+      Pixel Art E Shop Badge-1_9: -60443833943890755
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

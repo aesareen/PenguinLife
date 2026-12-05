@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: c752ec7e2ea85684a9c75644828c164d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6507463605707020333
+    second: snow-lodge-v1_0
+  - first:
+      213: -3945312802131411106
+    second: snow-lodge-v1_1
+  - first:
+      213: 1577861184638832818
+    second: snow-lodge-v1_2
+  - first:
+      213: -7971224204830501766
+    second: snow-lodge-v1_3
+  - first:
+      213: -2968669134978353988
+    second: snow-lodge-v1_4
+  - first:
+      213: 7721656816876425457
+    second: snow-lodge-v1_5
+  - first:
+      213: -1469301622163612927
+    second: snow-lodge-v1_6
+  - first:
+      213: -2835547610852540251
+    second: snow-lodge-v1_7
+  - first:
+      213: -8295833106469166651
+    second: snow-lodge-v1_8
+  - first:
+      213: -8557521734066969054
+    second: snow-lodge-v1_9
+  - first:
+      213: -4575469721565484534
+    second: snow-lodge-v1_10
+  - first:
+      213: -3621412748303163409
+    second: snow-lodge-v1_11
+  - first:
+      213: -9061229215715692501
+    second: snow-lodge-v1_12
+  - first:
+      213: -4368611879496189481
+    second: snow-lodge-v1_13
+  - first:
+      213: 9014158767368608019
+    second: snow-lodge-v1_14
+  - first:
+      213: 5474064484152367857
+    second: snow-lodge-v1_15
+  - first:
+      213: 5702340677255556984
+    second: snow-lodge-v1_16
+  - first:
+      213: 5443846509677295585
+    second: snow-lodge-v1_17
+  - first:
+      213: -9177995293525646694
+    second: snow-lodge-v1_18
+  - first:
+      213: 8154063993307192135
+    second: snow-lodge-v1_19
+  - first:
+      213: 8456201317735672545
+    second: snow-lodge-v1_20
+  - first:
+      213: 6615070111082667905
+    second: snow-lodge-v1_21
+  - first:
+      213: 9052003435172698865
+    second: snow-lodge-v1_22
+  - first:
+      213: 2466996060035996795
+    second: snow-lodge-v1_23
+  - first:
+      213: 296591243295765200
+    second: snow-lodge-v1_24
+  - first:
+      213: 5170127176992644483
+    second: snow-lodge-v1_25
+  - first:
+      213: 6123426417289062226
+    second: snow-lodge-v1_26
+  - first:
+      213: -9156812461045923830
+    second: snow-lodge-v1_27
+  - first:
+      213: 6871615316822890938
+    second: snow-lodge-v1_28
+  - first:
+      213: -6835796081968939226
+    second: snow-lodge-v1_29
+  - first:
+      213: -968172625730344320
+    second: snow-lodge-v1_30
+  - first:
+      213: -8870696320853484372
+    second: snow-lodge-v1_31
+  - first:
+      213: 9077850401210014384
+    second: snow-lodge-v1_32
+  - first:
+      213: -1588895118679706848
+    second: snow-lodge-v1_33
+  - first:
+      213: -2909742343390065759
+    second: snow-lodge-v1_34
+  - first:
+      213: -386878296355080681
+    second: snow-lodge-v1_35
+  - first:
+      213: -8877763741948154314
+    second: snow-lodge-v1_36
+  - first:
+      213: 5824134001339028776
+    second: snow-lodge-v1_37
+  - first:
+      213: 802997393698001864
+    second: snow-lodge-v1_38
+  - first:
+      213: -4303017053300925959
+    second: snow-lodge-v1_39
+  - first:
+      213: 3006411418135685165
+    second: snow-lodge-v1_40
+  - first:
+      213: -4685435461750924936
+    second: snow-lodge-v1_41
+  - first:
+      213: 8472996523212573596
+    second: snow-lodge-v1_42
+  - first:
+      213: 9197918120731267927
+    second: snow-lodge-v1_43
+  - first:
+      213: -3629790589805892427
+    second: snow-lodge-v1_44
+  - first:
+      213: 2397658683209975462
+    second: snow-lodge-v1_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snow-lodge-v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1229
+        height: 1222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2813fedba72f4a50800000000000000
+      internalID: 6507463605707020333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_1
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1180
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ff72dd8ee6f39c0800000000000000
+      internalID: -3945312802131411106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1141
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b056473360b5e510800000000000000
+      internalID: 1577861184638832818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_3
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1144
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74151ea1d5806190800000000000000
+      internalID: -7971224204830501766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1126
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4f2f1862b2dc6d0800000000000000
+      internalID: -2968669134978353988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_5
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1116
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0946fb6f5d82b60800000000000000
+      internalID: 7721656816876425457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_6
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1077
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b580795fdfb9be0800000000000000
+      internalID: -1469301622163612927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_7
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 779
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a04d67a87c16a8d0800000000000000
+      internalID: -2835547610852540251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 525
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1eafc2eb74fdc80800000000000000
+      internalID: -8295833106469166651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 489
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226e04392539d3980800000000000000
+      internalID: -8557521734066969054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_10
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 495
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0aa885b78aa080c0800000000000000
+      internalID: -4575469721565484534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_11
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 463
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef9150ea482ebdc0800000000000000
+      internalID: -3621412748303163409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_12
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 216
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20ffd8690c004280800000000000000
+      internalID: -9061229215715692501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_13
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 229
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9f31934a29f53c0800000000000000
+      internalID: -4368611879496189481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 222
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3199afdc3a9b81d70800000000000000
+      internalID: 9014158767368608019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 210
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fadb7f35a8c7fb40800000000000000
+      internalID: 5474064484152367857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 173
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fe31832a8c22f40800000000000000
+      internalID: 5702340677255556984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_17
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 146
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7b01dce8d6c8b40800000000000000
+      internalID: 5443846509677295585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_18
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 93
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92623b58e531a080800000000000000
+      internalID: -9177995293525646694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_19
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 133
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bd0e4fffd092170800000000000000
+      internalID: 8154063993307192135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_20
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea23dcab467a5570800000000000000
+      internalID: 8456201317735672545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_21
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 108
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fd267c7337dcb50800000000000000
+      internalID: 6615070111082667905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_22
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 133
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa951b2a2d2f9d70800000000000000
+      internalID: 9052003435172698865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_23
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 79
+        width: 92
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cdbbc88d78c3220800000000000000
+      internalID: 2466996060035996795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_24
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 85
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2b2241a24bd1400800000000000000
+      internalID: 296591243295765200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_25
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 101
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d5d34664bffb740800000000000000
+      internalID: 5170127176992644483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_26
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 94
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257e1ca12e7caf450800000000000000
+      internalID: 6123426417289062226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_27
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 63
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00cc70e4977ce080800000000000000
+      internalID: -9156812461045923830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_28
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 81
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab99c5829b1ec5f50800000000000000
+      internalID: 6871615316822890938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_29
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 99
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ffb395eaf5221a0800000000000000
+      internalID: -6835796081968939226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_30
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 97
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ae512602c5092f0800000000000000
+      internalID: -968172625730344320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_31
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 71
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacd925f1b4f4e480800000000000000
+      internalID: -8870696320853484372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_32
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba9248e7d00bfd70800000000000000
+      internalID: 9077850401210014384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_33
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 93
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0237eb1de4c13f9e0800000000000000
+      internalID: -1588895118679706848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_34
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 71
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab825251c48e97d0800000000000000
+      internalID: -2909742343390065759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_35
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 83
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716727e3d3881aaf0800000000000000
+      internalID: -386878296355080681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_36
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 47
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e6651c9e8dbc480800000000000000
+      internalID: -8877763741948154314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_37
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 55
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8255612440b73d050800000000000000
+      internalID: 5824134001339028776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_38
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 47
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c31fe600e1d42b00800000000000000
+      internalID: 802997393698001864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_39
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 15
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9dc83d9cc9844c0800000000000000
+      internalID: -4303017053300925959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_40
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28e7a2914be8b920800000000000000
+      internalID: 3006411418135685165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_41
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 39
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8795154a54df9feb0800000000000000
+      internalID: -4685435461750924936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_42
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 9
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b843d2271269570800000000000000
+      internalID: 8472996523212573596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_43
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753d0535cc195af70800000000000000
+      internalID: 9197918120731267927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_44
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 57
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc6095a0b460adc0800000000000000
+      internalID: -3629790589805892427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snow-lodge-v1_45
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 13
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a68c597ed1364120800000000000000
+      internalID: 2397658683209975462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      snow-lodge-v1_0: 6507463605707020333
+      snow-lodge-v1_1: -3945312802131411106
+      snow-lodge-v1_10: -4575469721565484534
+      snow-lodge-v1_11: -3621412748303163409
+      snow-lodge-v1_12: -9061229215715692501
+      snow-lodge-v1_13: -4368611879496189481
+      snow-lodge-v1_14: 9014158767368608019
+      snow-lodge-v1_15: 5474064484152367857
+      snow-lodge-v1_16: 5702340677255556984
+      snow-lodge-v1_17: 5443846509677295585
+      snow-lodge-v1_18: -9177995293525646694
+      snow-lodge-v1_19: 8154063993307192135
+      snow-lodge-v1_2: 1577861184638832818
+      snow-lodge-v1_20: 8456201317735672545
+      snow-lodge-v1_21: 6615070111082667905
+      snow-lodge-v1_22: 9052003435172698865
+      snow-lodge-v1_23: 2466996060035996795
+      snow-lodge-v1_24: 296591243295765200
+      snow-lodge-v1_25: 5170127176992644483
+      snow-lodge-v1_26: 6123426417289062226
+      snow-lodge-v1_27: -9156812461045923830
+      snow-lodge-v1_28: 6871615316822890938
+      snow-lodge-v1_29: -6835796081968939226
+      snow-lodge-v1_3: -7971224204830501766
+      snow-lodge-v1_30: -968172625730344320
+      snow-lodge-v1_31: -8870696320853484372
+      snow-lodge-v1_32: 9077850401210014384
+      snow-lodge-v1_33: -1588895118679706848
+      snow-lodge-v1_34: -2909742343390065759
+      snow-lodge-v1_35: -386878296355080681
+      snow-lodge-v1_36: -8877763741948154314
+      snow-lodge-v1_37: 5824134001339028776
+      snow-lodge-v1_38: 802997393698001864
+      snow-lodge-v1_39: -4303017053300925959
+      snow-lodge-v1_4: -2968669134978353988
+      snow-lodge-v1_40: 3006411418135685165
+      snow-lodge-v1_41: -4685435461750924936
+      snow-lodge-v1_42: 8472996523212573596
+      snow-lodge-v1_43: 9197918120731267927
+      snow-lodge-v1_44: -3629790589805892427
+      snow-lodge-v1_45: 2397658683209975462
+      snow-lodge-v1_5: 7721656816876425457
+      snow-lodge-v1_6: -1469301622163612927
+      snow-lodge-v1_7: -2835547610852540251
+      snow-lodge-v1_8: -8295833106469166651
+      snow-lodge-v1_9: -8557521734066969054
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
