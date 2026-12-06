@@ -26,7 +26,8 @@ namespace PenguinLife.Persistence
                 // Import the old, separate fishing coin purse once, when the wallet is first created.
                 // A pre-existing SQLite wallet always wins over PlayerPrefs and starting values.
                 database = new FishDatabase(DatabasePath, startingFish,
-                    Math.Max(0, PlayerPrefs.GetInt("PL_Coins", 0)), sledLevel, baitLevel);
+                    Math.Max(0, PlayerPrefs.GetInt("PL_Coins", 0)), sledLevel, baitLevel,
+                    PlayerPrefs.GetInt(PenguinLife.IceFishing.SaveKeys.BaitLevel, 0));
                 Debug.Log("Fish save database: " + DatabasePath);
             }
             return database.GetWallet();
@@ -39,6 +40,14 @@ namespace PenguinLife.Persistence
                 if (database == null) Initialize();
                 return database;
             }
+        }
+
+        public static FishWallet GetWallet() => Database.GetWallet();
+
+        public static void ResetUpgrades()
+        {
+            Database.ResetUpgrades();
+            PublishWallet();
         }
 
         public static bool RecordReward(string roundId, string minigame, int fishEarned, int placement, string outcome)

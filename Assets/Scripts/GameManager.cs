@@ -86,6 +86,33 @@ public class GameManager : MonoBehaviour
             FishSaveSystem.AddFish(amount);
     }
 
+#if UNITY_EDITOR
+    private const string GrantMenu = "Tools/Penguin Life/Add 100 Fish";
+    private const string ResetMenu = "Tools/Penguin Life/Reset Shop Upgrades";
+
+    [UnityEditor.MenuItem(GrantMenu, true)]
+    [UnityEditor.MenuItem(ResetMenu, true)]
+    private static bool CanTestWallet() => Application.isPlaying && Instance != null;
+
+    [UnityEditor.MenuItem(GrantMenu)]
+    private static void GrantTestFish()
+    {
+        Instance.AddFish(100);
+        Debug.Log($"Added 100 test fish. Balance: {Instance.Fish}");
+    }
+
+    [UnityEditor.MenuItem(ResetMenu)]
+    private static void ResetTestUpgrades()
+    {
+        if (!UnityEditor.EditorUtility.DisplayDialog("Reset shop upgrades?",
+            "This permanently clears sled and bait levels in this local save. Fish and race history stay unchanged. No refund.",
+            "Reset upgrades", "Cancel")) return;
+
+        FishSaveSystem.ResetUpgrades();
+        Debug.Log("Sled and bait reset. Start a new round to play without upgrades.");
+    }
+#endif
+
     public bool BuySledUpgrade()
     {
         return FishSaveSystem.BuyUpgrade(SledUpgradeCost, "sled");

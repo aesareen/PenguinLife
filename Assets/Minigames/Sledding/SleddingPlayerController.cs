@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.Controls;
 
 namespace PenguinLife.Sledding
 {
@@ -32,10 +33,8 @@ namespace PenguinLife.Sledding
 
             bool reachedLane = transform.position == GetLanePosition(currentLane);
 
-            bool goLeft = keyboard.leftArrowKey.wasPressedThisFrame
-                || (reachedLane && keyboard.leftArrowKey.isPressed);
-            bool goRight = keyboard.rightArrowKey.wasPressedThisFrame
-                || (reachedLane && keyboard.rightArrowKey.isPressed);
+            bool goLeft = MoveRequested(keyboard.leftArrowKey, keyboard.aKey, reachedLane);
+            bool goRight = MoveRequested(keyboard.rightArrowKey, keyboard.dKey, reachedLane);
 
             if (goLeft != goRight)
             {
@@ -48,6 +47,12 @@ namespace PenguinLife.Sledding
                 GetLanePosition(currentLane),
                 laneChangeSpeed * Time.deltaTime
             );
+        }
+
+        private static bool MoveRequested(KeyControl arrow, KeyControl letter, bool reachedLane)
+        {
+            return arrow.wasPressedThisFrame || letter.wasPressedThisFrame
+                || (reachedLane && (arrow.isPressed || letter.isPressed));
         }
 
         private Vector3 GetLanePosition(int lane)

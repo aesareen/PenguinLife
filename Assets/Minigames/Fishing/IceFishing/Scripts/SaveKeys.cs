@@ -2,7 +2,7 @@ namespace PenguinLife.IceFishing
 {
     /// <summary>
     /// PlayerPrefs keys shared with the rest of Penguin Life (Market, Sled Racing, Leaderboard).
-    /// The Market should write BaitLevel / RodLevel (0-3) and read/spend Coins.
+    /// BaitLevel is imported once into the Hub wallet. RodLevel remains separate.
     /// </summary>
     public static class SaveKeys
     {

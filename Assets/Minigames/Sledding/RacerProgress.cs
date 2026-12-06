@@ -14,6 +14,18 @@ namespace PenguinLife.Sledding
         [SerializeField] private float maxDownhillSpeed = 6.5f;
 
         private float downhillSpeed;
+        private float sledMultiplier = 1f;
+        private float difficultyMultiplier = 1f;
+
+        public void SetOpponentDifficulty(Difficulty difficulty)
+        {
+            difficultyMultiplier = GameSettings.OpponentSpeed(difficulty);
+        }
+
+        public void ApplySledUpgrade(int level)
+        {
+            sledMultiplier = PenguinLife.Persistence.UpgradeRules.SledSpeed(level);
+        }
 
         [Range(0f, 1f)]
         [SerializeField] private float hurtSpeedMultiplier = 0.88f;
@@ -52,7 +64,7 @@ namespace PenguinLife.Sledding
 
                 float boostMultiplier = iceBoostRemaining > 0f ? IceSpeedMultiplier : 1f;
 
-                return downhillSpeed * conditionMultiplier * boostMultiplier;
+                return downhillSpeed * sledMultiplier * difficultyMultiplier * conditionMultiplier * boostMultiplier;
             }
         }
 

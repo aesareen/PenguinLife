@@ -1,4 +1,5 @@
 using UnityEngine;
+using PenguinLife.Persistence;
 
 namespace PenguinLife.IceFishing
 {
@@ -22,13 +23,13 @@ namespace PenguinLife.IceFishing
                 new Vector2((MinX + MaxX) * 0.5f, game.pond.yMin + h * 0.5f), new Vector2(w + 0.6f, h), -3);
         }
 
-        /// <summary>Applies upgrades bought in the Market (saved in PlayerPrefs).</summary>
+        /// <summary>Read the Hub shop level at the start of every round.</summary>
         public void ApplyUpgrades()
         {
-            int bait = Mathf.Clamp(PlayerPrefs.GetInt(SaveKeys.BaitLevel, 0), 0, 3);
+            int bait = FishSaveSystem.GetWallet().BaitLevel;
             int rodLvl = Mathf.Clamp(PlayerPrefs.GetInt(SaveKeys.RodLevel, 0), 0, 3);
-            missCooldown = 1.5f - 0.25f * bait;
-            baitStrength = 1.5f + 0.25f * bait;
+            missCooldown = UpgradeRules.MissCooldown(bait);
+            baitStrength = UpgradeRules.BaitStrength(bait);
             hookSpeed = 5.5f + 0.5f * rodLvl;
             catchRadius = 0.9f + 0.05f * rodLvl;
         }

@@ -39,7 +39,7 @@ public class HubInteractable : MonoBehaviour
     {
         UpdateInteractionIcon();
 
-        if (!playerNearby || Keyboard.current == null)
+        if (!playerNearby || Keyboard.current == null || Time.timeScale == 0f)
             return;
 
         // Close the interaction panel with Escape
@@ -48,10 +48,6 @@ public class HubInteractable : MonoBehaviour
             ClosePanel();
             return;
         }
-
-        // Prevent interaction while the game is paused
-        if (Time.timeScale == 0f)
-            return;
 
         // Open or close the panel using E
         if (Keyboard.current.eKey.wasPressedThisFrame)
